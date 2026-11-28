@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.warsim-chronicle.sqlite3*
+Autosave*.txt
+/warsim-*.png
+/.play-warsim.py
