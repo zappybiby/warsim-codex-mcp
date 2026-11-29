@@ -1,0 +1,5140 @@
+{
+ "sha256": "93d159754192876538b175b1a50a515e256806dce9f03e2d7f50a32880686e5f",
+ "menus": {
+  "": {
+   "1": [
+    "Recruit, Sell, and Disband Troops"
+   ],
+   "2": [
+    "Hire Mercenary Companies"
+   ],
+   "3": [
+    "Manage Staff and Champions"
+   ],
+   "4": [
+    "Arrange Diplomacy"
+   ],
+   "5": [
+    "Change Laws of the Land"
+   ],
+   "6": [
+    "Kingdom Upgrades"
+   ],
+   "7": [
+    "Visit the Throne Room"
+   ],
+   "8": [
+    "Visit the Arena"
+   ],
+   "9": [
+    "Visit the Royal Bank"
+   ],
+   "10": [
+    "Visit Other Buildings"
+   ],
+   "11": [
+    "Kingdom Reports"
+   ]
+  },
+  "1": {
+   "1": [
+    "Hire Units"
+   ],
+   "2": [
+    "Sell Units"
+   ],
+   "3": [
+    "Disband Units"
+   ],
+   "4": [
+    "Disarm or Convert Units"
+   ],
+   "5": [
+    "Recruitment Upgrades"
+   ],
+   "6": [
+    "Troop Wages"
+   ],
+   "7": [
+    "Auto-Recruitment"
+   ]
+  },
+  "1/1": {
+   "1": [
+    "Look at hiring peasants"
+   ],
+   "2": [
+    "Look at hiring soldiers"
+   ],
+   "3": [
+    "Look at hiring knights"
+   ],
+   "4": [
+    "Look at hiring bandits"
+   ],
+   "5": [
+    "Look at hiring goblins"
+   ],
+   "6": [
+    "Look at other hirable units"
+   ]
+  },
+  "1/1/1": {
+   "1": [
+    "Hire Peasants from the local militia (5 gold) (",
+    "Hire Peasants from the local militia (3 gold) (",
+    "Hire Peasants from the local militia (1 gold) (",
+    "Hire Peasants from the local militia (free) (",
+    "Hire Peasants from the local militia (",
+    "Hire soldiers from the local militia ("
+   ],
+   "2": [
+    "Recruit Villagers from Smallhaven (free)"
+   ],
+   "3": [
+    "Recruit Villagers from Rihhm (free)"
+   ],
+   "4": [
+    "Hire Blackmarket scum (12 gold) (",
+    "Hire Blackmarket scum (10 gold) ("
+   ],
+   "5": [
+    "Recruit Villagers from Shaian (free)"
+   ],
+   "6": [
+    "Recruit Villagers from Darkdale (free)"
+   ],
+   "7": [
+    "Recruit Villagers from Snatchsand (free)"
+   ],
+   "8": [
+    "Recruit Villagers from Calm Sands (free)"
+   ],
+   "9": [
+    "Recruit Villagers from Arasuk (free)"
+   ],
+   "10": [
+    "Recruit all free peasants available"
+   ]
+  },
+  "1/1/2": {
+   "1": [
+    "Hire soldiers from the local Guilds and Forts ("
+   ],
+   "2": [
+    "Hire soldiers from the Northern Merc Post (40 gold) (",
+    "Hire soldiers from the Northern Merc Post (65 gold) ("
+   ],
+   "3": [
+    "Hire soldiers from the Combat Academy (40 gold) (",
+    "Hire soldiers from the Combat Academy (55 gold) ("
+   ],
+   "4": [
+    "Recruit hunters from Huntsmans Rest (free)"
+   ],
+   "5": [
+    "Hire mercenaries from the Drylands Nomads (42 gold) ("
+   ]
+  },
+  "1/1/3": {
+   "1": [
+    "Hire Knights from the noble houses ("
+   ],
+   "2": [
+    "Hire Knights from the Holy Order of the Roses (600 gold) ("
+   ]
+  },
+  "1/1/4": {
+   "1": [
+    "Hire bandits from your prison (10 gold) ("
+   ],
+   "2": [
+    "Hire bandits from the Northern Merc Post (25 gold) (",
+    "Hire bandits from the Northern Merc Post (40 gold) ("
+   ],
+   "3": [
+    "Hire bandit mercenaries from the Blackmarket (25 gold) (",
+    "Hire bandit mercenaries from the Blackmarket (35 gold) ("
+   ],
+   "4": [
+    "Hire bandit mercs from Bentha's Holy Land ("
+   ],
+   "5": [
+    "Hire some Thickblood bandits (40 gold) ("
+   ]
+  },
+  "1/1/5": {
+   "1": [
+    "Hire Tribal Goblins from the local goblin slaver (free) (",
+    "Hire Goblin Berserkers from the local goblin slaver (",
+    "Hire Tribal Goblins from the local goblin slaver ("
+   ],
+   "2": [
+    "Hire goblin berserkers from Goblinwood (25 gold) ("
+   ],
+   "3": [
+    "Recruit goblins from Uktak (free)"
+   ],
+   "4": [
+    "Recruit goblins from Goblinwood (free)"
+   ]
+  },
+  "1/1/6": {
+   "1": [
+    "Hire"
+   ],
+   "2": [
+    "Hire"
+   ],
+   "3": [
+    "Hire"
+   ],
+   "4": [
+    "Ask if anyone will join you from the Blackmarket (1 chance left) (free)",
+    "Ask if anyone will join you from the Blackmarket (2 chances left) (free)",
+    "Ask if anyone will join you from the Blackmarket (3 chances left) (free)"
+   ],
+   "5": [
+    "Go to the Adventurer's Quarter Merc Post ("
+   ],
+   "6": [
+    "Go to the Darkdale Foreign Merc Post ("
+   ],
+   "7": [
+    "Buy slaves (3 gold each) (",
+    "Take your Slaves ("
+   ],
+   "8": [
+    "Buy slave soldiers (5 gold each) (",
+    "Take your Slave Soldiers ("
+   ]
+  },
+  "1/2": {
+   "1": [
+    "Sell Peasants to the local militia (3 gold)",
+    "Sell Peasants to the local militia (1 gold)",
+    "Give Peasants to the local militia",
+    "Sell Peasants to the local militia ("
+   ],
+   "2": [
+    "Sell Soldiers to the local Guilds and Forts ("
+   ],
+   "3": [
+    "Sell Knights to the noble houses ("
+   ]
+  },
+  "1/3": {
+   "1": [
+    "Disband some of your peasants"
+   ],
+   "2": [
+    "Disband some of your soldiers"
+   ],
+   "3": [
+    "Disband some of your knights"
+   ],
+   "4": [
+    "Disband some of your goblin tribals"
+   ],
+   "5": [
+    "Disband some of your bandits"
+   ]
+  },
+  "1/4": {
+   "1": [
+    "Disarm soldiers and convert them into Peasants (free)"
+   ],
+   "2": [
+    "Convert Knights to Recruiters (free)"
+   ],
+   "3": [
+    "Convert Recruiters to Knights (free)"
+   ],
+   "4": [
+    "Train slaves into slave soldiers (3 gold each)"
+   ],
+   "5": [
+    "Train Bandits into soldiers (15 gold each)",
+    "Train Bandits into soldiers (5 gold each)"
+   ],
+   "6": [
+    "Train Tribals into Berserkers (15 gold each)",
+    "Train Tribals into soldiers (10 gold each)"
+   ],
+   "7": [
+    "Train Tribals into Berserkers (5 gold each)"
+   ],
+   "8": [
+    "Train Bandits into peasants (3 gold each)"
+   ],
+   "9": [
+    "Train Soldiers into Knights (200 gold each)"
+   ],
+   "10": [
+    "Train Goblin Berserkers into soldiers (5 gold each)"
+   ],
+   "11": [
+    "Disarm slave soldiers into slaves (free)"
+   ]
+  },
+  "1/5": {
+   "1": [
+    "Militia recruitment signs (500) (More hireable recruits each turn)",
+    "Bigger militia recruitment signs (1k) (More hireable recruits each turn)",
+    "Giant militia recruitment signs (2k) (More hireable recruits each turn)",
+    "Imperial Militia Recruitment Posts (14k) (More hireable recruits each turn)",
+    "Imperial Militia Recruitment Centres (30k) (More hireable recruits each turn)",
+    "Imperial Militia Recruitment Complexes (250k) (More hireable recruits each turn)"
+   ],
+   "2": [
+    "Nobility Post (150 gold) (1 in 20 chance of recruiting a knight each turn)",
+    "Large Nobility Post (300 gold) (1 in 10 chance of recruiting a knight each turn)",
+    "Basic Nobility Quarters (1k) (1 in 3 chance of recruiting a knight each turn)",
+    "Small Nobility Quarters (2.5k) (1 in 2 chance of recruiting a knight each turn)",
+    "Nobility Quarters (10k) (2 in 3 chance of recruiting a knight each turn)",
+    "Extended Quarters (25k) (Recruit between 1-2 knights each turn)",
+    "Advanced Quarters (50k) (Recruit between 2-3 knights each turn)",
+    "Grand Quarters (100k) (Recruit between 3-5 knights each turn)",
+    "Imperial Nobility Complex (150k) (Recruit between 5-8 knights each turn)"
+   ],
+   "3": [
+    "Little Foreign Mercenary Hall (20k) (Chance to hire foreign mercenaries)",
+    "Foreign Mercenary Hall (50k) (More chance to hire foreign mercenaries)",
+    "Grand Foreign Mercenary Hall (90k) (Better and larger quantity mercenaries)"
+   ],
+   "4": [
+    "Foreign mercenary signs (500) (+5% size of foreign mercenary groups)",
+    "Bigger foreign mercenary signs (1k) (+10% size of foreign mercenary groups)",
+    "Giant foreign mercenary signs (2k) (+15% size of foreign mercenary groups)"
+   ],
+   "5": [
+    "Recruitment Hall (25k) (can turn knights into recruiters)",
+    "Grand Recruitment Hall (30k) (recruiters are more effective)"
+   ],
+   "6": [
+    "Small Market Favour (500 gold) (Unit prices 10% more likely to drop each year)",
+    "Market Favour (2k) (Unit prices 20% more likely to drop each year)",
+    "Big Market Favour (5k) (Unit prices 50% more likely to drop each year)",
+    "Grand Market Favour (15k) (Unit prices 100% more likely to drop each year)"
+   ]
+  },
+  "1/6": {
+   "1": [
+    "Soldier Wages (currently"
+   ],
+   "2": [
+    "Knight and Recruiter Wages (currently",
+    "Knight Wages (currently"
+   ]
+  },
+  "1/7": {
+   "1": [
+    "I cannot be bothered to set it up myself, automate the automation for me!",
+    "Stop autorecruiting and scrap my recruitment rules",
+    "Yes, resume the automated recruitment"
+   ],
+   "2": [
+    "Yes, I will lay out the way I want recruitment to be automated",
+    "Pause autorecruiting but keep my rules saved for now",
+    "Scrap the old automated recruitment rules... We'll start again"
+   ],
+   "0": [
+    "There shall be no automation today",
+    "All looks fine to me, as you were",
+    "Leave it paused for now"
+   ],
+   "3": [
+    "I wish to tweak the current rules"
+   ]
+  },
+  "1/7/new": {
+   "1": [
+    "I cannot be bothered to set it up myself, automate the automation for me!"
+   ],
+   "2": [
+    "Yes, I will lay out the way I want recruitment to be automated"
+   ],
+   "0": [
+    "There shall be no automation today"
+   ]
+  },
+  "1/7/active": {
+   "1": [
+    "Stop autorecruiting and scrap my recruitment rules"
+   ],
+   "2": [
+    "Pause autorecruiting but keep my rules saved for now"
+   ],
+   "3": [
+    "I wish to tweak the current rules"
+   ],
+   "0": [
+    "All looks fine to me, as you were"
+   ]
+  },
+  "1/7/paused": {
+   "1": [
+    "Yes, resume the automated recruitment"
+   ],
+   "2": [
+    "Scrap the old automated recruitment rules... We'll start again"
+   ],
+   "0": [
+    "Leave it paused for now"
+   ]
+  },
+  "2": {
+   "6": [
+    "Put out the call for more mercenary groups (500 gold)",
+    "Put out the call for new mercenary groups in the region (2500 gold)",
+    "Put out the call beyond our borders for new mercenary groups (5000 gold)",
+    "Put out the call far beyond our borders for new mercenary groups (10000 gold)",
+    "Put out the call across the seas for new mercenary groups (25000 gold)",
+    "Put out the call to all corners of the realm and beyond for new mercenary groups (50000 gold)"
+   ],
+   "7": [
+    "Visit the Little Foreign Mercenary Hall",
+    "Visit the Foreign Mercenary Hall",
+    "Visit the Grand Foreign Mercenary Hall"
+   ],
+   "8": [
+    "Provide land for mercenaries to occupy"
+   ]
+  },
+  "2/company": {
+   "1": [
+    "Order them to attack a faction",
+    "Hire Permanently ("
+   ],
+   "2": [
+    "Provide Soldiers",
+    "Provide Peasants",
+    "Provide Demons",
+    "Provide Goblin",
+    "Hire for one attack ("
+   ],
+   "3": [
+    "Fire Mercenary Group",
+    "Assess the"
+   ],
+   "4": [
+    "Request Group Disband",
+    "About"
+   ],
+   "5": [
+    "Attempt Assimilation",
+    "Learn of the groups origins"
+   ],
+   "6": [
+    "Assess the"
+   ],
+   "7": [
+    "Learn of the groups origins"
+   ],
+   "8": [
+    "About"
+   ]
+  },
+  "2/company/hired": {
+   "1": [
+    "Order them to attack a faction"
+   ],
+   "2": [
+    "Provide Soldiers",
+    "Provide Peasants",
+    "Provide Demons",
+    "Provide Goblin"
+   ],
+   "3": [
+    "Fire Mercenary Group"
+   ],
+   "4": [
+    "Request Group Disband"
+   ],
+   "5": [
+    "Attempt Assimilation"
+   ],
+   "6": [
+    "Assess the"
+   ],
+   "7": [
+    "Learn of the groups origins"
+   ],
+   "8": [
+    "About"
+   ]
+  },
+  "2/company/available": {
+   "1": [
+    "Hire Permanently ("
+   ],
+   "2": [
+    "Hire for one attack ("
+   ],
+   "3": [
+    "Assess the"
+   ],
+   "4": [
+    "About"
+   ],
+   "5": [
+    "Learn of the groups origins"
+   ]
+  },
+  "2/8": {
+   "1": [
+    "Provide a territory (Req 1 Land)"
+   ],
+   "2": [
+    "Provide a territory (Req 1 Land)"
+   ],
+   "3": [
+    "Provide a territory (Req 1 Land)"
+   ],
+   "4": [
+    "Provide a territory (Req 1 Land)"
+   ],
+   "5": [
+    "Provide a territory (Req 1 Land)"
+   ]
+  },
+  "2/company/targets": {
+   "1": [
+    "Rebels"
+   ],
+   "2": [
+    "Bandit Horde"
+   ],
+   "3": [
+    "Great Goblin Kingdom of Krut"
+   ],
+   "4": [
+    "Great Goblin Kingdom of Erak"
+   ],
+   "5": [
+    "(campaign specific)"
+   ],
+   "6": [
+    "(campaign specific)"
+   ],
+   "7": [
+    "(campaign specific)"
+   ],
+   "8": [
+    "(campaign specific)"
+   ],
+   "9": [
+    "(campaign specific)"
+   ],
+   "10": [
+    "(campaign specific)"
+   ],
+   "11": [
+    "(campaign specific)"
+   ],
+   "12": [
+    "(campaign specific)"
+   ],
+   "13": [
+    "(campaign specific)"
+   ],
+   "14": [
+    "(campaign specific)"
+   ],
+   "15": [
+    "Undead Horde"
+   ],
+   "16": [
+    "Slave Rebels"
+   ],
+   "17": [
+    "(campaign specific)"
+   ],
+   "18": [
+    "The Demon Horde"
+   ],
+   "0": [
+    "Never mind, I want to reconsider"
+   ]
+  },
+  "3": {
+   "1": [
+    "Head Diplomat:   (Hire a Head Diplomat)",
+    "Head Diplomat:"
+   ],
+   "2": [
+    "Spy master:      (Hire a Spy master)",
+    "Spy master:"
+   ],
+   "3": [
+    "Court Jester:    (Hire a Court Jester)",
+    "Court Jester:"
+   ],
+   "4": [
+    "High General:    (Hire a High General)",
+    "High General:"
+   ],
+   "5": [
+    "Steward:         (Hire a Steward)",
+    "Steward:"
+   ],
+   "6": [
+    "First Champion:  (Hire a First Champion)",
+    "First Champion:"
+   ],
+   "7": [
+    "Second Champion: (Hire a Second Champion)",
+    "Second Champion:"
+   ],
+   "8": [
+    "Third Champion:  (Hire a Third Champion)",
+    "Third Champion:"
+   ],
+   "9": [
+    "Fourth Champion: (Hire a Fourth Champion)",
+    "Fourth Champion:"
+   ],
+   "10": [
+    "Fifth Champion:  (Hire a Fifth Champion)",
+    "Fifth Champion:"
+   ],
+   "11": [
+    "Game Master:"
+   ],
+   "12": [
+    "Court Musician:"
+   ],
+   "13": [
+    "Have a staff meeting"
+   ]
+  },
+  "3/1": {
+   "1": [
+    "Train Diplomat ("
+   ],
+   "2": [
+    "End Auto-Training",
+    "Auto-Train Diplomat ("
+   ],
+   "3": [
+    "View Faction Relations"
+   ],
+   "4": [
+    "What do you do?"
+   ],
+   "5": [
+    "Do you have any advice for me?"
+   ],
+   "6": [
+    "View the World Saga"
+   ],
+   "7": [
+    "Fire Diplomat"
+   ],
+   "8": [
+    "Rename Diplomat"
+   ],
+   "9": [
+    "Execute him"
+   ]
+  },
+  "3/2": {
+   "1": [
+    "Train Spymaster ("
+   ],
+   "2": [
+    "End Auto-Training",
+    "Auto-Train Spymaster ("
+   ],
+   "3": [
+    "I want my Yearly Spy Reports back at the end of the year",
+    "I don't want Spy Reports at the end of the year"
+   ],
+   "4": [
+    "I want less detailed Spy Reports",
+    "I want more detailed Spy Reports"
+   ],
+   "5": [
+    "Tell me what else you can do"
+   ],
+   "6": [
+    "I want to be informed of what adventuring parties are up to each turn",
+    "I don't want to hear about adventuring parties anymore"
+   ],
+   "7": [
+    "Do you have any advice for me?"
+   ],
+   "8": [
+    "Stop alerting me of battles between other factions",
+    "I want you to let me know of any battles between other factions"
+   ],
+   "9": [
+    "Fire Spymaster"
+   ],
+   "10": [
+    "Rename Spymaster"
+   ],
+   "11": [
+    "Execute him"
+   ]
+  },
+  "3/3": {
+   "1": [
+    "Train Jester ("
+   ],
+   "2": [
+    "End Auto-Training",
+    "Auto-Train Jester ("
+   ],
+   "3": [
+    "Ask"
+   ],
+   "4": [
+    "Fire Jester"
+   ],
+   "5": [
+    "Rename Jester"
+   ],
+   "6": [
+    "Execute him"
+   ]
+  },
+  "3/4": {
+   "1": [
+    "Train General ("
+   ],
+   "2": [
+    "End Auto-Training",
+    "Auto-Train General ("
+   ],
+   "3": [
+    "Ask"
+   ],
+   "4": [
+    "Ask"
+   ],
+   "5": [
+    "Ask"
+   ],
+   "6": [
+    "View current troop count"
+   ],
+   "7": [
+    "Faction Rankings"
+   ],
+   "8": [
+    "Change troop wages"
+   ],
+   "9": [
+    "Display race instead of kingdom name",
+    "Kingdom name instead of display race",
+    "Kingdom name instead both kingdom name and race name"
+   ],
+   "10": [
+    "Show both kingdom name and race name"
+   ],
+   "11": [
+    "Stop asking if I want to use bluetrii before battles",
+    "Ask if I want to use bluetrii before battles"
+   ],
+   "12": [
+    "Do you have any advice for me?"
+   ],
+   "13": [
+    "Replace Kingdom's Guard Helmets"
+   ],
+   "14": [
+    "Discuss watching or skipping your own fights"
+   ],
+   "15": [
+    "Fire General"
+   ],
+   "16": [
+    "Rename General"
+   ],
+   "17": [
+    "Execute him"
+   ],
+   "0": [
+    "Exit"
+   ]
+  },
+  "3/4/14": {
+   "1": [
+    "Always skip battles and see the reports"
+   ],
+   "2": [
+    "Always watch battles"
+   ],
+   "3": [
+    "Have the option to skip or watch each time"
+   ],
+   "0": [
+    "Exit"
+   ]
+  },
+  "3/5": {
+   "1": [
+    "Train Steward ("
+   ],
+   "2": [
+    "End Auto-Training",
+    "Auto-Train Steward ("
+   ],
+   "3": [
+    "Show me last years throne room report"
+   ],
+   "4": [
+    "What do you do?"
+   ],
+   "5": [
+    "Imprison everyone who visits the throne room",
+    "Stop imprisoning everyone in the throne room"
+   ],
+   "6": [
+    "Do you have any advice for me?"
+   ],
+   "7": [
+    "Stop giving me your reports at the end of the turn",
+    "Give me reports of the throne room at the end of the turn"
+   ],
+   "8": [
+    "Fire Steward"
+   ],
+   "9": [
+    "Rename Steward"
+   ],
+   "10": [
+    "Execute him"
+   ]
+  },
+  "3/champion": {
+   "1": [
+    "Ask about"
+   ],
+   "2": [
+    "View"
+   ],
+   "3": [
+    "Fire Champion"
+   ],
+   "4": [
+    "Demote from first champion to other vacant position",
+    "Promote to First Champion"
+   ],
+   "5": [
+    "Poke the Chimchogre",
+    "Rename Champion"
+   ],
+   "6": [
+    "Execute him"
+   ]
+  },
+  "3/13": {
+   "1": [
+    "Ask a question about finances and harvest"
+   ],
+   "2": [
+    "Ask a question about other groups and kingdoms"
+   ],
+   "3": [
+    "Ask a question about military matters"
+   ],
+   "4": [
+    "Ask a question about the wider realm"
+   ],
+   "5": [
+    "Ask something else"
+   ],
+   "6": [
+    "Dismiss a member from the meeting"
+   ],
+   "7": [
+    "Trap door options"
+   ],
+   "0": [
+    "End the Meeting"
+   ]
+  },
+  "3/11": {
+   "1": [
+    "Train Games Master ("
+   ],
+   "2": [
+    "End Auto-Training",
+    "Auto-Train Games Master ("
+   ],
+   "3": [
+    "Play Sudden Death"
+   ],
+   "4": [
+    "Play Coin flip game"
+   ],
+   "5": [
+    "Play Rock Paper Scissors",
+    "Fire Games Master"
+   ],
+   "6": [
+    "Play Caverns and Cave Trolls",
+    "Fire Games Master",
+    "Rename Games Master"
+   ],
+   "7": [
+    "Fire Games Master",
+    "Rename Games Master"
+   ],
+   "8": [
+    "Rename Games Master"
+   ],
+   "9": [
+    "Execute him"
+   ]
+  },
+  "3/12": {
+   "1": [
+    "Train Court Musician ("
+   ],
+   "2": [
+    "End Auto-Training",
+    "Auto-Train Court Musician ("
+   ],
+   "3": [
+    "Play Me A Song"
+   ],
+   "4": [
+    "Fire Court Musician"
+   ],
+   "5": [
+    "Play the copycat game"
+   ],
+   "6": [
+    "Give"
+   ],
+   "7": [
+    "Can you find me a trumpet group to follow me everywhere I go (100 gold)",
+    "Get rid of this trumpet group please"
+   ],
+   "8": [
+    "Rename Court Musician"
+   ],
+   "9": [
+    "Execute him"
+   ]
+  },
+  "4": {
+   "1": [
+    "The Rebels [At War]",
+    "The Rebels"
+   ],
+   "2": [
+    "The Bandit Horde [Truced]",
+    "The Bandit Horde",
+    "The Bandit Horde [At War]"
+   ],
+   "3": [
+    "The Goblin Kingdom of Krut",
+    "The Goblin Kingdom of Krut [At War]"
+   ],
+   "4": [
+    "The Goblin Kingdom of Erak",
+    "The Goblin Kingdom of Erak [At War]"
+   ],
+   "5": [
+    "Independent Territories"
+   ],
+   "6": [
+    "(campaign specific)"
+   ],
+   "7": [
+    "Bandits of the Realm",
+    "Bandit Groups"
+   ],
+   "8": [
+    "Adventurer Groups"
+   ],
+   "9": [
+    "(campaign specific)"
+   ],
+   "10": [
+    "Slave Revolt"
+   ],
+   "11": [
+    "Deserters"
+   ],
+   "12": [
+    "(campaign specific)"
+   ],
+   "13": [
+    "The Demon Horde"
+   ],
+   "14": [
+    "Refugee camps"
+   ],
+   "15": [
+    "Void Army"
+   ],
+   "16": [
+    "The Grand Council of Baiaa"
+   ],
+   "17": [
+    "Wild Vampires"
+   ],
+   "18": [
+    "Vampire Hunters"
+   ]
+  },
+  "4/1": {
+   "1": [
+    "Bribe them to stop raiding you (",
+    "End the Truce"
+   ],
+   "2": [
+    "Bribe them to disband ("
+   ],
+   "3": [
+    "About the Rebels"
+   ],
+   "4": [
+    "About Faradal the Kinslayer"
+   ],
+   "5": [
+    "View their troop tree"
+   ],
+   "6": [
+    "View their relations with other factions"
+   ]
+  },
+  "4/2": {
+   "1": [
+    "Offer Peace",
+    "End the Truce"
+   ],
+   "2": [
+    "Bribe them to disband ("
+   ],
+   "3": [
+    "About the Bandit Horde"
+   ],
+   "4": [
+    "About Phenor the Bandit Overlord"
+   ],
+   "5": [
+    "View their troop tree"
+   ],
+   "6": [
+    "View their relations with other factions"
+   ]
+  },
+  "4/2/peace": {
+   "1": [
+    "Send a soldier as an emissary (moderate success)"
+   ],
+   "2": [
+    "Send a knight as an emissary (high success)"
+   ],
+   "3": [
+    "Send your diplomat  (moderate success)",
+    "Send your diplomat (highest success)",
+    "Send your diplomat (high success)"
+   ]
+  },
+  "4/3": {
+   "1": [
+    "About the Kingdom of Krut"
+   ],
+   "2": [
+    "About King Ooolak"
+   ],
+   "3": [
+    "View their troop tree"
+   ],
+   "4": [
+    "View their relations with other factions"
+   ],
+   "5": [
+    "Make peace with the Krut (",
+    "Make peace with the Krut",
+    "Visit the Great Krut Totem"
+   ],
+   "6": [
+    "View Goblin Bannerwall"
+   ],
+   "7": [
+    "Watch a Krut Dance"
+   ],
+   "8": [
+    "Speak to King Ooolak"
+   ]
+  },
+  "4/4": {
+   "1": [
+    "About the Kingdom of Erak"
+   ],
+   "2": [
+    "About King Gurnak"
+   ],
+   "3": [
+    "View their troop tree"
+   ],
+   "4": [
+    "View their relations with other factions"
+   ],
+   "5": [
+    "Make peace with the Erak (",
+    "Make peace with the Erak"
+   ]
+  },
+  "4/5": {},
+  "4/5/kingdom": {
+   "1": [
+    "Troop Tree",
+    "Offer Peace (requires a soldier as emissary)",
+    "Trade and Diplomacy"
+   ],
+   "2": [
+    "Kingdom Information",
+    "Troop Tree"
+   ],
+   "3": [
+    "Leader Information",
+    "Kingdom Information"
+   ],
+   "4": [
+    "View their relations with other factions",
+    "Leader Information",
+    "Unique Locations"
+   ],
+   "5": [
+    "View their relations with other factions",
+    "Vassal Options",
+    "Attempt to Vassalise Kingdom"
+   ],
+   "6": [
+    "Attempt to Vassalise Kingdom",
+    "Declare War on"
+   ],
+   "7": [
+    "Request them declare war on someone"
+   ]
+  },
+  "4/5/kingdom/trade": {
+   "1": [
+    "End Trade Agreement",
+    "Trade Agreement"
+   ],
+   "2": [
+    "Send a Gift of Gold"
+   ],
+   "3": [
+    "Hire Troops"
+   ],
+   "4": [
+    "End Alliance",
+    "Alliance"
+   ],
+   "5": [
+    "Request Financial Aid"
+   ],
+   "6": [
+    "Send Military Aid (10 Soldiers)"
+   ],
+   "7": [
+    "Request Military Aid"
+   ],
+   "8": [
+    "Gift Land"
+   ],
+   "9": [
+    "Buy Land ("
+   ]
+  },
+  "4/6": {
+   "1": [
+    "Give the militia orders"
+   ],
+   "2": [
+    "Check the militias stats"
+   ],
+   "3": [
+    "Speak to the militia leader"
+   ],
+   "4": [
+    "Build upgrades to the militia"
+   ],
+   "5": [
+    "What is the militia?"
+   ],
+   "6": [
+    "Fire the Militia Leader"
+   ]
+  },
+  "4/6/1": {
+   "1": [
+    "Ask the Militia to stop getting involved in military affairs"
+   ],
+   "2": [
+    "Ask the Militia to defend",
+    "Ask the Militia to get involved in more defensive actions"
+   ],
+   "3": [
+    "Buy Troops from the Militia"
+   ],
+   "4": [
+    "Sell Troops to the Militia"
+   ],
+   "5": [
+    "Ask the Militia to cease operations",
+    "Ask the Militia to resume operations"
+   ]
+  },
+  "4/6/4": {
+   "1": [
+    "Militia recruitment signs (500) (More recruits each turn)",
+    "Bigger militia recruitment signs (1k) (More recruits each turn)",
+    "Giant militia recruitment signs (2k) (More recruits each turn)",
+    "Imperial Militia Recruitment Posts (14k) (More hireable recruits each turn)",
+    "Imperial Militia Recruitment Centres (30k) (More hireable recruits each turn)",
+    "Imperial Militia Recruitment Complexes (250k) (More hireable recruits each turn)"
+   ],
+   "2": [
+    "Militia council room (8k) (Militia is less likely to disband)",
+    "Militia council chambers (16k) (Militia will never disband from world events)"
+   ],
+   "3": [
+    "Militia old weapons stash (1k) (+10 Battlescore per unit)",
+    "Militia weapons stash (3k) (+11 Battlescore per unit)",
+    "Militia good weapons stash (6k) (+11 Battlescore per unit)",
+    "Militia elite weapons stash (15k) (+10 Battlescore per unit)"
+   ]
+  },
+  "4/7": {
+   "1": [
+    "View the current report on the general bandit situation"
+   ]
+  },
+  "4/7/1": {
+   "1": [
+    "View the current effects of the general bandit level"
+   ],
+   "2": [
+    "How can I reduce the general bandit level"
+   ],
+   "3": [
+    "How can I increase the general bandit level"
+   ],
+   "4": [
+    "Enable notifications of new bandit groups (currently disabled)",
+    "Disable notifications of new bandit groups (currently enabled)"
+   ],
+   "5": [
+    "Attempt to root out the last remnants of banditry"
+   ]
+  },
+  "4/7/gang": {
+   "1": [
+    "Speak to the leader",
+    "Bribe them to stop raiding you (",
+    "Break the Truce"
+   ],
+   "2": [
+    "View their stats",
+    "Ask your diplomat to try and make peace (risk you'll lose the diplomat)",
+    "Pay them to attack another faction ("
+   ],
+   "3": [
+    "View their troop tree",
+    "View their stats"
+   ],
+   "4": [
+    "View their leader's information",
+    "View their troop tree"
+   ],
+   "5": [
+    "Sell bandits to them (20 gold each)",
+    "View their leader's information"
+   ],
+   "6": [
+    "View their relations with other factions"
+   ],
+   "7": [
+    "Speak to"
+   ],
+   "8": [
+    "Speak to a random bandit"
+   ],
+   "9": [
+    "Sell bandits to them (10 gold each)",
+    "Buy bandits from them (15 gold each)",
+    "Buy land from them (10000 gold per land)"
+   ],
+   "10": [
+    "Invite them to join"
+   ]
+  },
+  "4/8": {},
+  "4/8/group": {
+   "1": [
+    "View"
+   ],
+   "2": [
+    "View"
+   ],
+   "3": [
+    "View"
+   ],
+   "4": [
+    "Try to summon them to your throne room ("
+   ],
+   "5": [
+    "Send out a small warband to fight them (Once per turn, 1 knight 20 soldiers)"
+   ],
+   "6": [
+    "Send out a warband to fight them (Once per turn, 5 knights 100 soldiers)"
+   ]
+  },
+  "4/8/group/4": {
+   "1": [
+    "Send an emissary summoning them to your throne room with an offer"
+   ],
+   "2": [
+    "Send an emissary summoning them to your throne room with a demand"
+   ],
+   "3": [
+    "Send an emissary with a gift and an invite to the throne room (100 gold) (Decent success)"
+   ],
+   "4": [
+    "Send an emissary with a generous gift and an invite to the throne room (500 gold) (High success)"
+   ],
+   "5": [
+    "Send an emissary with a very generous gift and an invite to the throne room (2500 gold) (Highest success)"
+   ]
+  },
+  "4/9": {
+   "1": [
+    "Speak to"
+   ],
+   "2": [
+    "About"
+   ],
+   "3": [
+    "Have"
+   ],
+   "4": [
+    "Have"
+   ]
+  },
+  "4/11": {
+   "1": [
+    "Attack the known deserters"
+   ],
+   "2": [
+    "Hire the deserters ("
+   ],
+   "3": [
+    "Bribe the deserters to disband ("
+   ]
+  },
+  "4/13": {
+   "1": [
+    "About the Demon Overlord"
+   ],
+   "2": [
+    "About The Demon Horde"
+   ]
+  },
+  "4/15": {
+   "1": [
+    "About the Void Army"
+   ],
+   "2": [
+    "??? ??? ??? ??? ???"
+   ]
+  },
+  "4/16": {
+   "1": [
+    "Arrange for all prisoners to be brought to Baiaa each",
+    "Cease bringing prisoners to Baiaa"
+   ],
+   "2": [
+    "Give 100 peasants as a trade (8000 gold)",
+    "Give 100 peasants as a trade (4000 gold)"
+   ],
+   "3": [
+    "Give 100 slaves as a trade (4000 gold)",
+    "Give 100 slaves as a trade (2000 gold)"
+   ],
+   "4": [
+    "Stop giving tribute to prevent vampires being allowed",
+    "Pay 25 slaves annual tribute for the council to"
+   ],
+   "5": [
+    "View the current laws of Baiaa"
+   ]
+  },
+  "4/17": {
+   "1": [
+    "About the Wild Vampires"
+   ]
+  },
+  "5": {
+   "1": [
+    "Taxes and Subsidies"
+   ],
+   "2": [
+    "Recruitment and Training"
+   ],
+   "3": [
+    "Goblin Policies"
+   ],
+   "4": [
+    "Mercenary Policies"
+   ],
+   "5": [
+    "Social Policies"
+   ],
+   "6": [
+    "Crime Policies"
+   ],
+   "7": [
+    "Celebrations"
+   ],
+   "8": [
+    "Others"
+   ],
+   "9": [
+    "Demonic Laws",
+    "Evil Policies"
+   ],
+   "10": [
+    "Evil Policies"
+   ]
+  },
+  "5/1": {
+   "1": [
+    "Remove Gambling Tax (Higher Betting Limit)",
+    "Gambling Tax (Up to 220 gold per land each year)"
+   ],
+   "2": [
+    "Cannot Declare Banking Tax (No Bank Available)",
+    "End Banking Tax (Higher Interest Rate)",
+    "Banking Tax (Up to 110 gold per land each year)"
+   ],
+   "3": [
+    "Land Tax (Up to 60 gold per land owned each year)",
+    "End Land Tax (Large Popularity Boost)"
+   ],
+   "4": [
+    "Revoke Arena Subsidy (Lower Betting Max)",
+    "Subsidise Arena (Higher Betting Max, costs 1k per year)"
+   ],
+   "5": [
+    "Revoke Militia Subsidy (More Militia Recruits, costs 1k per year)",
+    "Subsidise Militia (More Militia Recruits, costs 1k per year)"
+   ],
+   "6": [
+    "End Tax, Tax (Gain some public opinion but lose the income)",
+    "Tax, Tax (Tax people's tax, more tax = more tax tax)"
+   ]
+  },
+  "5/2": {
+   "1": [
+    "Declare Free Enlistment (Gain some soldiers each turn)"
+   ],
+   "2": [
+    "Declare Forceful Enlistment (Gain lots of peasants each turn)"
+   ],
+   "3": [
+    "Declare No Enlistment (No recruits will join you)"
+   ],
+   "4": [
+    "Ban Local Militia (No militia, more peasants if forced enlistment active)",
+    "Revoke Local Militia Ban (Allows militia to return)"
+   ],
+   "5": [
+    "Allow Peasant Training (Allows peasants to be turned into soldiers)",
+    "Cease Peasant Training (Stops peasants being turned into soldiers)"
+   ]
+  },
+  "5/3": {
+   "1": [
+    "End Goblin Scourge",
+    "Goblin Scourge (Pay 4 gold bounty per goblin head)"
+   ],
+   "2": [
+    "Allow Goblin Slavery",
+    "Ban Goblin Slavery"
+   ],
+   "3": [
+    "Begin the Goblin Celebration (1k Per turn)",
+    "End the Goblin Celebration"
+   ]
+  },
+  "5/4": {
+   "1": [
+    "Permit mercenary companies",
+    "Outlaw mercenary companies"
+   ],
+   "2": [
+    "Regular mercenary groups (Active)",
+    "Force regular mercenary groups"
+   ],
+   "3": [
+    "Large mercenary groups (Active)",
+    "Large mercenary group grant [Costs 2.5k per turn]"
+   ],
+   "4": [
+    "Small mercenary groups (Active)",
+    "Force small mercenary groups"
+   ]
+  },
+  "5/5": {
+   "1": [
+    "Alms for the Poor (",
+    "Cease Giving Alms to the Poor"
+   ],
+   "2": [
+    "Hire the Love Cult to increase public Order (",
+    "Fire the Love Cult"
+   ],
+   "3": [
+    "Look at freeing slaves"
+   ]
+  },
+  "5/6": {
+   "1": [
+    "Re-Open the Prison",
+    "Close the Prison (Set prisoners free)"
+   ],
+   "2": [
+    "Declare Mass Execution Law (Keeps prison population low)",
+    "End Mass Execution Law"
+   ],
+   "3": [
+    "Declare Rehabilitation Law (1k gold per turn)",
+    "End Rehabilitation Law"
+   ],
+   "4": [
+    "Allow Overzealous Arrests (more prisoners per turn)",
+    "Revoke Overzealous Arrests"
+   ],
+   "5": [
+    "Hire guards to stop folk prying gold from your gold road (1k per turn)",
+    "You cannot afford the 1k to hire guards to protect the gold road",
+    "Fire the guards protecting the gold road for you (save 1k per turn)"
+   ]
+  },
+  "5/7": {
+   "1": [
+    "Declare a new celebration",
+    "Cancel the Celebration of"
+   ]
+  },
+  "5/7/1": {
+   "1": [
+    "Every Two-Years"
+   ],
+   "2": [
+    "Every Three-Years"
+   ],
+   "3": [
+    "Every Four-Years"
+   ],
+   "4": [
+    "Every Five-Years"
+   ],
+   "5": [
+    "Every Ten-Years"
+   ],
+   "6": [
+    "Every Twenty-Years"
+   ],
+   "7": [
+    "Every Fifty-Years"
+   ],
+   "8": [
+    "Every Hundred-Years"
+   ],
+   "9": [
+    "Just once, this year"
+   ]
+  },
+  "5/8": {
+   "1": [
+    "End Bandit Scourge",
+    "Bandit Scourge (offer a 5 gold reward for bandits)"
+   ],
+   "2": [
+    "Regular Harvest Hours",
+    "Longer Harvest Hours (peasants work hard, issues may arise)"
+   ],
+   "3": [
+    "Enforce Laws",
+    "Forgive outlaws (allow outlaws back into society)"
+   ],
+   "4": [
+    "Force everyone to wear hats",
+    "Stop forcing everyone to wear hats"
+   ],
+   "5": [
+    "Declare a different number for our current year"
+   ],
+   "6": [
+    "Rename the kingdom"
+   ],
+   "7": [
+    "Change your noble title (currently:"
+   ],
+   "8": [
+    "Change your royal title (currently:"
+   ],
+   "9": [
+    "Change your personal mister/miss/etc title (currently:"
+   ],
+   "10": [
+    "Free Slaves and Slave Soldiers"
+   ]
+  },
+  "5/demonic": {
+   "1": [
+    "Declare"
+   ]
+  },
+  "5/evil": {
+   "1": [
+    "Declare 'Pillaging' (Your soldiers can rob peasants, you get a cut)",
+    "End the Pillaging Law"
+   ],
+   "2": [
+    "Declare A Curfew (More Arrests)",
+    "End the curfew"
+   ],
+   "3": [
+    "Declare A 'Breathing Tax' (extra money from people)",
+    "End the breathing tax"
+   ],
+   "4": [
+    "Declare A 'Walking Tax'",
+    "End the walking tax"
+   ],
+   "5": [
+    "Declare"
+   ],
+   "6": [
+    "Name Unity (From now on everyone must have the same name)",
+    "Stop forcing everyone to have the same name"
+   ]
+  },
+  "6": {
+   "1": [
+    "Military Buildings"
+   ],
+   "2": [
+    "Guilds and Order Buildings"
+   ],
+   "3": [
+    "Productivity Buildings"
+   ],
+   "4": [
+    "Arena Buildings"
+   ],
+   "5": [
+    "Recruitment Buildings"
+   ],
+   "6": [
+    "Income Buildings"
+   ],
+   "7": [
+    "Other Buildings"
+   ],
+   "8": [
+    "Reclaim Barren Land (10000 gold) ("
+   ],
+   "9": [
+    "Reclaim all Barren Lands (10k gold each) ("
+   ],
+   "10": [
+    "Necromantic Buildings"
+   ],
+   "11": [
+    "Golden-Touched Buildings"
+   ]
+  },
+  "6/1": {
+   "1": [
+    "Training Grounds (10k) (Trains 1-50 peasants to soldiers per turn)",
+    "Barracks (50k) (Trains 1-250 peasants per turn and can train units directly)",
+    "Grand Barracks (100k) (Trains 1-500 peasants per turn and can train units directly)",
+    "Imperial Grand Barracks (150k) (More training, 20% strength boost to all units)"
+   ],
+   "2": [
+    "Armoury (25k) (+5% Stronger units)",
+    "Grand Armoury (50k) (+10% Stronger units)",
+    "Royal Armoury (100k) (+15% Stronger units)"
+   ],
+   "3": [
+    "Defence Palisades (5k) (Less likely to get raided by bandits)",
+    "Heavy Defence Palisades (10k) (Less likely to get raided by bandits)",
+    "Thorn-Laced Defence Palisades (15k) (Less likely to get raided by bandits)"
+   ],
+   "4": [
+    "Mercenary Training Outpost (25k) (All hired mercenary units get +3 stats)",
+    "Mercenary Training Camp (15k) (All hired mercenary units get +1 stats)"
+   ],
+   "5": [
+    "Mercenary Rest Hall (16k) (Mercenary groups will not disband)",
+    "Small Mercenary Rest Hall (8k) (Mercenary groups less likely to disband)"
+   ],
+   "6": [
+    "Recruitment signs (500) (More recruits each turn)",
+    "Bigger recruitment signs (1k) (More recruits each turn)",
+    "Giant recruitment signs (2k) (More recruits each turn)"
+   ],
+   "7": [
+    "Militia recruitment signs (500) (More recruits each turn)",
+    "Bigger militia recruitment signs (1k) (More recruits each turn)",
+    "Giant militia recruitment signs (2k) (More recruits each turn)",
+    "Imperial Militia Recruitment Posts (14k) (More hireable recruits each turn)",
+    "Imperial Militia Recruitment Centres (30k) (More hireable recruits each turn)",
+    "Imperial Militia Recruitment Complexes (250k) (More hireable recruits each turn)"
+   ],
+   "8": [
+    "Militia council room (8k) (Militia is less likely to disband)",
+    "Militia council chambers (16k) (Militia will never disband from world events)"
+   ],
+   "9": [
+    "Militia old weapons stash (1k) (+10 Battlescore per unit)",
+    "Militia weapons stash (3k) (+11 Battlescore per unit)",
+    "Militia good weapons stash (6k) (+11 Battlescore per unit)",
+    "Militia elite weapons stash (15k) (+10 Battlescore per unit)"
+   ],
+   "10": [
+    "Slave training pen (12k) (Allows training of slaves to slave soldiers)"
+   ],
+   "11": [
+    "Guard Genital Protection Plates (1k) (Your guards can't be hit in the balls)",
+    "Guard Spiked Genital Protectors (2k) (A sharp defence is the best offence)"
+   ],
+   "12": [
+    "Grease up your War-Champions (500) (Champions in battle gain +5% strength)",
+    "Basic War-Champion Armour (1k) (Champions in battle gain +10% strength)",
+    "War-Champion Basic Training Camp (2k) (Champions in battle gain +20% strength)",
+    "Sturdy War-Champion Armour (4k) (Champions in battle gain +30% strength)",
+    "War-Champion Training Camp (5k) (Champions in battle gain +40% strength)",
+    "Well-Crafted War-Champion Armour (6k) (Champions in battle gain +50% strength)",
+    "War-Champion Basic Blade Training (10k) (Champions in battle gain +60% strength)",
+    "War-Champion Journeyman Blade Training (15k) (Champions in battle gain +75% strength)",
+    "War-Champion Advanced Blade Training (20k) (Champions in battle gain +100% strength)",
+    "War-Champion Master of Blade Training (25k) (Champions in battle gain +125% strength)",
+    "Battle-Magic Buffed War-Champions (35k) (Champions in battle gain +150% strength)",
+    "Dark Battle-Magic Buffed War-Champions (40k) (Champions in battle gain +200% strength)",
+    "Obsidian Armour for War-Champions (50k) (Champions in battle gain +250% strength)",
+    "Primeforged Obsidian Armour for War-Champions (60k) (Champions in battle gain +300% strength)",
+    "Ultimate Training for War-Champions (75k) (Champions in battle gain +400% strength)",
+    "Dark-Magic Infused Obsidian Armour for War-Champions (90k) (Champions in battle gain +500% strength)",
+    "War-Champion Power Potions (100k) (Champions in battle gain +600% strength)",
+    "Advanced War-Champion Power Potions (120k) (Champions in battle gain +700% strength)",
+    "Ultimate War-Champion Power Potions (140k) (Champions in battle gain +800% strength)",
+    "Godly Training for War-Champions (250k) (Champions in battle gain +1000% strength)",
+    "Universal-Power Training for War-Champions (500k) (Champions in battle gain +2500% strength)"
+   ]
+  },
+  "6/2": {
+   "1": [
+    "Explorers Guild (60k) (+2 explore chances per turn)",
+    "Grand Explorers Guild (120k) (+2 explore chances per turn)"
+   ],
+   "2": [
+    "Hall of Order (30k) (Allows you to found your own knightly order)"
+   ],
+   "3": [
+    "Terraformers Guild (36k) (can capture barren lands)"
+   ],
+   "4": [
+    "Emissary Hut (500) (+1 emissary for contacting adventurers)",
+    "House of Emissaries (3k) (+1 emissary for contacting adventurers)",
+    "Emissaries Little Guild Hall (15k) (+1 emissary for contacting adventurers)",
+    "Emissaries Guild Hall (30k) (+1 emissary for contacting adventurers)",
+    "Grand Emissaries Guild Hall (65k) (+1 emissary for contacting adventurers)"
+   ],
+   "5": [
+    "Slaver's Guild (35k) (Gain a stream of slaves each turn)",
+    "Grand Slaver's Guild (60k) (More slaves and slave soldiers)",
+    "Re-Open Grand Slaver's Guild",
+    "Re-Open Slaver's Guild"
+   ],
+   "6": [
+    "Close Slaver's Guild",
+    "Close Grand Slaver's Guild"
+   ]
+  },
+  "6/3": {
+   "1": [
+    "Shrine of Harvest (25k) (+50% Income from each harvest)",
+    "Temple of Harvest (50k) (+100% Income from each harvest)",
+    "Grand Temple of Harvest (75k) (+150% Income from each harvest)",
+    "Imperial Harvest Temple-Complex (125k) (+250% Income from each harvest)"
+   ],
+   "2": [
+    "Sturdy Scythes and Pitchforks (5k) (+10% Income from harvest)",
+    "Iron Scythes and Pitchforks (10k) (+20% Income from harvest)",
+    "Steel Scythes and Pitchforks (15k) (+30% Income from harvest)"
+   ],
+   "3": [
+    "Better Mining Tools (25k) (+15-30% Mine Income)"
+   ],
+   "4": [
+    "Basic whips for prison guards (3k) (50% more income from prisoners)",
+    "Steel tipped whips for prison guards (5k) (Double income from prisoners)"
+   ],
+   "5": [
+    "Dirt Paths (4k) (+3% productivity: caravans, tax, harvest, visitors)",
+    "Dirt Roads (8k) (+5% productivity: caravans, tax, harvest, visitors)",
+    "Pebble Road (12k) (+8% productivity: caravans, tax, harvest, visitors)",
+    "Cobbled Road (15k) (+13% productivity: caravans, tax, harvest, visitors)",
+    "Smoothstone Road (20k) (+20% productivity: caravans, tax, harvest, visitors)",
+    "Tar Paved Road (25k) (Improves all productivity by 25%: caravans, tax, harvest)",
+    "Gold Road (100k) (+50% productivity: caravans, tax, harvest, visitors)"
+   ],
+   "6": [
+    "Hire guards to stop folk prying gold from your gold road (1k per turn)",
+    "Fire the guards protecting the gold road for you (save 1k per turn)"
+   ]
+  },
+  "6/4": {
+   "1": [
+    "Grand Champion's Quarters (10k) (If given to Grand Champion +25 strength)",
+    "Grand Champion's Manor (40k) (If given to Grand Champion +50 strength)",
+    "Grand Champion's Palace (100k) (If given to Grand Champion +75 strength)"
+   ],
+   "2": [
+    "Monument to Champions (10k) (More Heroes in Arena Fights)"
+   ]
+  },
+  "6/5": {
+   "1": [
+    "Nobility Post (150 gold) (1 in 20 chance of recruiting a knight each turn)",
+    "Large Nobility Post (300 gold) (1 in 10 chance of recruiting a knight each turn)",
+    "Basic Nobility Quarters (1k) (1 in 3 chance of recruiting a knight each turn)",
+    "Small Nobility Quarters (2.5k) (1 in 2 chance of recruiting a knight each turn)",
+    "Nobility Quarters (10k) (2 in 3 chance of recruiting a knight each turn)",
+    "Extended Quarters (25k) (Recruit between 1-2 knights each turn)",
+    "Advanced Quarters (50k) (Recruit between 2-3 knight each turn)",
+    "Grand Quarters (100k) (Recruit between 3-5 knight each turn)",
+    "Imperial Nobility Complex (150k) (Recruit between 5-8 knights each turn)"
+   ],
+   "2": [
+    "Little Foreign Mercenary Hall (20k) (Chance to hire foreign mercenaries)",
+    "Foreign Mercenary Hall (50k) (More chance to hire foreign mercenaries)",
+    "Grand Foreign Mercenary Hall (90k) (Better and larger quantity mercenaries)"
+   ],
+   "3": [
+    "Recruitment Hall (25k) (can turn knights into recruiters)",
+    "Grand Recruitment Hall (30k) (recruiters are more effective)"
+   ],
+   "4": [
+    "Goblin Hut (150) (1 in 3 chance of a goblin joining you each turn)",
+    "Goblin Huts (1500) (+0-2 goblins joining you each turn)",
+    "Small Goblin Commune (3k) (+0-4 goblins joining you each turn)",
+    "Goblin Commune (6k) (+0-6 goblins joining you each turn)",
+    "Small Goblin Village (10k) (+0-10 goblins joining you each turn)",
+    "Goblin Village (15k) (+0-15 goblins joining you each turn)",
+    "Large Goblin Village (20k) (+0-25 goblins joining you each turn)",
+    "Small Goblin Hamlet (30k) (+0-35 goblins joining you each turn)",
+    "Goblin Hamlet (40k) (+0-45 goblins joining you each turn)",
+    "Large Goblin Hamlet (55k) (+0-60 goblins joining you each turn)",
+    "Small Goblin Town (70k) (+0-80 goblins joining you each turn)",
+    "Goblin Town (100k) (+0-120 goblins joining you each turn)",
+    "Large Goblin Town (135k) (+0-150 goblins joining you each turn)",
+    "Small Goblin City (150k) (+0-200 goblins joining you each turn)",
+    "Goblin City (200k) (+0-250 goblins joining you each turn)",
+    "Large Goblin City (250k) (+0-350 goblins joining you each turn)",
+    "Goblin Megacity (350k) (+0-500 goblins joining you each turn)",
+    "Huge Goblin Megacity (500k) (+0-750 goblins joining you each turn)",
+    "Goblin City-State (750k) (+0-1000 goblins joining you each turn)",
+    "Huge Goblin City-State (1m) (+0-2500 goblins joining you each turn)"
+   ],
+   "5": [
+    "Foreign mercenary signs (500) (+5% size of foreign mercenary groups)",
+    "Bigger foreign mercenary signs (1k) (+10% size of foreign mercenary groups)",
+    "Giant foreign mercenary signs (2k) (+15% size of foreign mercenary groups)"
+   ],
+   "6": [
+    "Free Potatoes signs (500) (+50% more goblins captured by slavers)",
+    "Goblin Ditch Traps (2k) (+100% more goblins captured by slavers)",
+    "Goblin Cage Traps (4k) (+200% more goblins captured by slavers)"
+   ]
+  },
+  "6/6": {
+   "1": [
+    "Little Tax Office (15k) (Increases tax income 10%)",
+    "Tax Office (30k) (Increases tax income 30%)",
+    "Grand Tax Office (45k) (Increases tax income 50%)",
+    "Royal Tax Office (60k) (Increases tax income 70%)"
+   ],
+   "2": [
+    "Trade Post (5k) (Allows trade caravans)",
+    "Advanced Trade Post (10k) (50% more trade caravan income)",
+    "Grand Trade Post (25k) (Double Trade caravan income)",
+    "Grand Imperial Trade Post (60k) (Triple Trade caravan income)"
+   ],
+   "3": [
+    "Prison Labour Yard (10k) (Earn income from prisoners)"
+   ],
+   "4": [
+    "Tribute collection boxes (400) (+5% tribute from tributary locations)",
+    "Tribute collection stands (1500) (+10% tribute from tributary locations)",
+    "Tribute collection outposts (15k) (+25% tribute from tributary locations)"
+   ],
+   "5": [
+    "Terraton Bank Crafters (50k) (Allows the bank to convert your bank gold to a terraton)"
+   ]
+  },
+  "6/7": {
+   "1": [
+    "Library (30k) (Gain Ability to read books)",
+    "Grand Library (50k) (Adds more books to library)"
+   ],
+   "2": [
+    "Artifact Hall (25k) (Allows you to store discovered artifacts)",
+    "Grand artifact Hall (40k) (Protects your artifacts from thieves)"
+   ],
+   "3": [
+    "Giant Statue of Yourself (50k) (Chance of increased public order)",
+    "Statue of Yourself (20k) (Chance of increased public order)"
+   ],
+   "4": [
+    "Little Throne Room (15k) (2x Visitors, can arrange meetings)",
+    "Throne Room (25k) (2x Visitors, can hire a steward)",
+    "Large Throne Room (35k) (2x Visitors, Summon entertainers, Host Celebration)",
+    "Grand Throne Room (45k) (50% more visitors, More entertainers)",
+    "Royal Throne Room (55k) (25% more visitors)"
+   ],
+   "5": [
+    "Extend the Prison (10k) (+500 maximum prisoners)",
+    "Extend the Prison (20k) (+1000 maximum prisoners)",
+    "Extend the Prison (30k) (+2500 maximum prisoners)",
+    "Extend the Prison (40k) (+5000 maximum prisoners)",
+    "Extend the Prison (50k) (+5000 maximum prisoners)",
+    "Extend the Prison (60k) (+10000 maximum prisoners)",
+    "Extend the Prison (70k) (+15000 maximum prisoners)",
+    "Extend the Prison (80k) (+20000 maximum prisoners)",
+    "Extend the Prison (90k) (+20000 maximum prisoners)",
+    "Extend the Prison (100k) (+20000 maximum prisoners)"
+   ],
+   "6": [
+    "Build a trap door under your throne room (1k) (can drop people through it)",
+    "View Trap Door Upgrades"
+   ],
+   "7": [
+    "Little Monster Pit (25k) (Allows you to keep a personal monster)",
+    "Monster Pit (30k) (Allows you to have an additional monster)",
+    "Grand Monster Pit (50k) (Allows you to have an additional monster)"
+   ],
+   "8": [
+    "Goblin Slaver's Personal Guard (150 gold) (Slaver half as likely to get killed)",
+    "Goblin Slaver's Guard Group (500 gold) (Slaver 10x less likely to get killed)",
+    "Goblin Slaver's Army of Guards (5k) (No chance of slaver getting killed)"
+   ],
+   "9": [
+    "Throne room signs (500) (5% more throne room visitors each year)",
+    "Bigger throne room signs (1k) (10% more throne room visitors each year)",
+    "Giant throne room signs (2k) (15% more throne room visitors each year)"
+   ],
+   "10": [
+    "Wooden Climbing Picks (100) (Climbing knights are more likely to succeed)",
+    "Iron Climbing Picks (250) (Climbing knights are more likely to succeed)",
+    "Steel Climbing Picks (400) (Climbing knights are more likely to succeed)",
+    "Gold Climbing Picks (1000) (Climbing knights are more likely to succeed)",
+    "Diamond Climbing Picks (2500) (Climbing knights are more likely to succeed)"
+   ],
+   "11": [
+    "Reclaim Forgotten Trails to the Lands Beyond (1k) (+1 Lands Beyond Explore Chance per turn)",
+    "Improve the Trails to the Lands Beyond (2.5k) (+1 Lands Beyond Explore Chance per turn)",
+    "Expand the Lands Beyond Trail System (8k) (+1 Lands Beyond Explore Chance per turn)"
+   ],
+   "12": [
+    "Throne Room Boozetap (500) (Can drink in your throne room)",
+    "Throne Room Drinking Hole (5k) (Bigger drinking comps and more free drinks)",
+    "Throne Room Tavern (20k) (Bigger drinking comps, more drinks, and more visitors)",
+    "Throne Room Drinking Chambers (40k) (Improves the tavern and adds a vomit hole)",
+    "Throne Room Tavern Complex (80k) (Bigger comps, more free booze, +15% visitors)",
+    "Throne Room Royal Boozechamber (100k) (Bigger comps, more free booze, +20% visitors)"
+   ],
+   "13": [
+    "Scout Training (2.5k) (Always at least 3 choices, sometimes 4 when scouting in the lands beyond)",
+    "Improved Scout Training (5k) (Always at least 4 choices, sometimes 5 when scouting in the lands beyond)",
+    "Expert Scout Training (10k) (Always at least 5 choices, sometimes 6 when scouting in the lands beyond)"
+   ],
+   "14": [
+    "Build a Demonic Totem (25k) (Makes demon horde stronger)",
+    "Build Another Demonic Totem (25k) (Makes demon horde stronger)("
+   ]
+  },
+  "6/10": {
+   "1": [
+    "Corpse Salts (2.5k) (Unawoken corpses rot slightly slower)",
+    "Corpse Salt Sprinklers (10k) (Unawoken corpses rot slower)",
+    "Corpse Salts cursed with Frost Magic (20k) (Unawoken corpses don't rot)"
+   ],
+   "2": [
+    "Corpse Holes (5k) (More unawoken corpses gained each year from your lands)",
+    "Corpse Boxes (7.5k) (More unawoken corpses gained each year from your lands)",
+    "Corpse Collection Stations (12.5k) (More unawoken corpses gained each year from your lands)",
+    "Corpse Collection Guilds (40k) (More unawoken corpses gained each year from your lands)"
+   ]
+  },
+  "6/11": {
+   "1": [
+    "Create a Terraton of Gold (Cost 1 Billion Gold)"
+   ],
+   "2": [
+    "Resmelt a Terraton back into Gold (+980 million gold)"
+   ],
+   "3": [
+    "Build the Grand Golden Spire of Knowledge (Cost 1 Terraton)"
+   ],
+   "4": [
+    "Build the Terraton Arena (Cost 1 Terraton)"
+   ],
+   "5": [
+    "Build the Terraton Tavern (Cost 1 Terraton)"
+   ],
+   "6": [
+    "Build the Terraton Catapult (Cost 1 Terraton)"
+   ]
+  },
+  "7": {
+   "1": [
+    "Send in the next visitor",
+    "There is no one here, sit and ponder"
+   ],
+   "2": [
+    "Arrange entertainment"
+   ],
+   "3": [
+    "Upgrade Throne Room"
+   ],
+   "4": [
+    "Manage the number of visitors",
+    "Tell your guards you are no longer seeing visitors",
+    "Tell your guards you are now allowing visitors"
+   ],
+   "5": [
+    "Set the rules for who you want visiting your throne room",
+    "Call a meeting of the Council of"
+   ],
+   "6": [
+    "Call a meeting of the Council of",
+    "Learn about managing the realm or read reports"
+   ],
+   "7": [
+    "Re-visit the tutorial and learn more about managing the realm",
+    "Visit the Mad Kings Dungeon Room",
+    "Look at the Crown of Mai",
+    "Communicate with the Demon Overlord",
+    "Retire from Ruling the Realm"
+   ],
+   "8": [
+    "Visit the Mad King's Dungeon Room",
+    "Look at the Crown of Mai",
+    "Communicate with the Demon Overlord",
+    "Retire from Ruling the Realm",
+    "Speak with your demonic advisor"
+   ],
+   "9": [
+    "Retire from Ruling the Realm",
+    "Speak with your demonic advisor"
+   ],
+   "10": [
+    "Retire from Ruling the Realm"
+   ]
+  },
+  "7/2": {
+   "1": [
+    "Musical"
+   ],
+   "2": [
+    "Comedic"
+   ],
+   "3": [
+    "Magic and Mystery"
+   ],
+   "4": [
+    "Violence"
+   ],
+   "5": [
+    "Everything Else"
+   ],
+   "6": [
+    "Arrange a Royal Celebration"
+   ],
+   "7": [
+    "Visit the Throne Room Boozetap",
+    "Visit the Throne Room Drinking Hole",
+    "Visit the Throne Room Tavern",
+    "Visit the Throne Room Drinking Chambers",
+    "Visit the Throne Room Tavern Complex",
+    "Visit the Throne Room Grand Drinkery",
+    "Visit the Terraton Tavern"
+   ]
+  },
+  "7/2/1": {
+   "1": [
+    "Invite an Orcish Grunter (free)",
+    "Invite an Orcish Grunter (50 gold)"
+   ],
+   "2": [
+    "Invite a Luteplayer (free)",
+    "Invite a Luteplayer (55 gold)"
+   ],
+   "3": [
+    "Invite a Gnome Whistler (free)",
+    "Invite a Gnome Whistler (35 gold)"
+   ],
+   "4": [
+    "Invite a Goblin Drummer (free)",
+    "Invite a Goblin Drummer (30 gold)"
+   ],
+   "5": [
+    "Invite a Clicker (free)",
+    "Invite a Clicker (35 gold)"
+   ],
+   "6": [
+    "Invite a Chanter (free)",
+    "Invite a Chanter (30 gold)"
+   ],
+   "7": [
+    "Invite the Blackmarket Shanty Singers (400 gold)"
+   ],
+   "8": [
+    "Invite the Magnificent Wulf Thorenson (250 gold)"
+   ],
+   "9": [
+    "Invite the Wild Skalds Band (300 gold)"
+   ],
+   "10": [
+    "Invite the Crew of the Long-Serpent (800 gold)"
+   ],
+   "11": [
+    "Invite a musical abomination (1000 gold)"
+   ]
+  },
+  "7/2/2": {
+   "1": [
+    "Invite a comedian (60 gold)"
+   ],
+   "2": [
+    "Invite a goblin dancer (45 gold)"
+   ],
+   "3": [
+    "Invite a pair of gnome insult warriors from the Cave Gnome Village (10 gold)",
+    "Invite a pair of gnome insult warriors (50 gold)"
+   ],
+   "4": [
+    "Invite a farting abomination (100 gold)"
+   ]
+  },
+  "7/2/3": {
+   "1": [
+    "Invite a Sand-Talker (666 gold)"
+   ],
+   "2": [
+    "Invite a Changeling (80 gold)"
+   ],
+   "3": [
+    "Invite a Conjurer of Illusion (500 gold)"
+   ]
+  },
+  "7/2/4": {
+   "1": [
+    "Invite a set of Brawlers (100 gold)"
+   ],
+   "2": [
+    "Invite an Eastern Scorpion Breeder (free as you own the scorpion pit)",
+    "Invite an Eastern Scorpion Breeder (300 gold)"
+   ],
+   "3": [
+    "Invite a pair of axe throwers (500 gold)"
+   ],
+   "4": [
+    "Invite a Monster Tamer to arrange a monster fight (1500 gold)"
+   ]
+  },
+  "7/2/5": {
+   "1": [
+    "Invite a Juggler (50 gold)"
+   ],
+   "2": [
+    "Invite a Acrobat (65 gold)"
+   ],
+   "3": [
+    "Invite a Love-Cult Councillor (free)"
+   ],
+   "4": [
+    "Invite a Poet (30 gold)"
+   ],
+   "5": [
+    "Invite a Rat Racer (100 gold)"
+   ],
+   "6": [
+    "Invite a Game Master to join your staff (20 gold)"
+   ],
+   "7": [
+    "Invite the famed advisor 'The Great'Gar Gallock' for some advice (20 gold)"
+   ]
+  },
+  "7/3": {
+   "1": [
+    "Little Throne Room (15k) (Double Visitors, can arrange meetings)",
+    "Throne Room (25k) (Double Visitors, can hire a steward)",
+    "Large Throne Room (35k) (Double Visitors, Can summon entertainers)",
+    "Grand Throne Room (45k) (50% more visitors, More entertainers)",
+    "Royal Throne Room (55k) (25% more visitors)"
+   ],
+   "2": [
+    "Build a trap door under your throne room (1k) (can drop people through it)"
+   ]
+  },
+  "7/4": {
+   "1": [
+    "Tell everyone to go away, I no longer want any visitors"
+   ],
+   "2": [
+    "I'd like to send away some of the throne room visitors"
+   ],
+   "3": [
+    "Set a maximum number of throne room visitors allowed in each year",
+    "Change the number of visitors allowed (currently"
+   ]
+  },
+  "7/visitor-rules": {
+   "1": [
+    "Change the rules"
+   ],
+   "2": [
+    "Take the painting down from your throne room wall"
+   ]
+  },
+  "7/visitor-rules/1": {
+   "1": [
+    "Criminal Cases (Currently allowed)",
+    "Criminal Cases (Currently not allowed)"
+   ],
+   "2": [
+    "Begging (Currently allowed)",
+    "Begging (Currently not allowed)"
+   ],
+   "3": [
+    "Jesters (Currently allowed)",
+    "Jesters (Currently not allowed)"
+   ],
+   "4": [
+    "Entertainers (Currently allowed)",
+    "Entertainers (Currently not allowed)"
+   ],
+   "5": [
+    "Mercenaries (Currently allowed)",
+    "Mercenaries (Currently not allowed)"
+   ],
+   "6": [
+    "People looking for work (Currently allowed)",
+    "People looking for work (Currently not allowed)"
+   ],
+   "7": [
+    "Complaints (Currently allowed)",
+    "Complaints (Currently not allowed)"
+   ],
+   "8": [
+    "Sellers and Merchants (Currently allowed)",
+    "Sellers and Merchants (Currently not allowed)"
+   ],
+   "9": [
+    "Goblins (Currently allowed)",
+    "Goblins (Currently not allowed)"
+   ],
+   "10": [
+    "Bards (Currently allowed)",
+    "Bards (Currently not allowed)"
+   ],
+   "11": [
+    "Rabble (Currently allowed)",
+    "Rabble (Currently not allowed)"
+   ]
+  },
+  "7/mirror": {
+   "1": [
+    "Speak to the mirror"
+   ],
+   "2": [
+    "Stare at the mirror"
+   ],
+   "0": [
+    "Step away from the mirror"
+   ]
+  },
+  "7/demonic-advisor": {
+   "1": [
+    "Tell me about this realm"
+   ],
+   "2": [
+    "Tell me about the demon overlord"
+   ],
+   "3": [
+    "Tell me about yourself"
+   ],
+   "4": [
+    "What are you?"
+   ],
+   "5": [
+    "Tell me about demons"
+   ],
+   "6": [
+    "Tell me about"
+   ],
+   "7": [
+    "How should I help the demon overlord"
+   ],
+   "8": [
+    "Tell me about ruling"
+   ],
+   "9": [
+    "How can I get demons"
+   ],
+   "10": [
+    "How can I get wealth"
+   ],
+   "11": [
+    "Can I become the new overlord?"
+   ],
+   "12": [
+    "Tell me the history of the horde"
+   ],
+   "13": [
+    "Has the horde ever succeeded"
+   ],
+   "14": [
+    "What happens when we win"
+   ],
+   "15": [
+    "What happens if we lose"
+   ],
+   "0": [
+    "Leave"
+   ]
+  },
+  "7/tutorial": {
+   "1": [
+    "Recruitment, Military",
+    "Recruitment, Military (short version)",
+    "Recruitment, Military (really simple version)"
+   ],
+   "2": [
+    "Recruitment, High Council",
+    "Recruitment, High Council (short version)",
+    "Recruitment, High Council (really simple version)"
+   ],
+   "3": [
+    "Diplomacy",
+    "Diplomacy (short version)",
+    "Diplomacy (really simple version)"
+   ],
+   "4": [
+    "Laws",
+    "Laws (short version)",
+    "Laws (really simple version)"
+   ],
+   "5": [
+    "Buildings in the Kingdom",
+    "Buildings in the Kingdom (short version)",
+    "Buildings in the Kingdom (really simple version)"
+   ],
+   "6": [
+    "The Throne Room",
+    "The Throne Room (short version)",
+    "The Throne Room (really simple version)"
+   ],
+   "7": [
+    "The Arena",
+    "The Arena (short version)",
+    "The Arena (really simple version)"
+   ],
+   "8": [
+    "Military Action",
+    "Military Action (short version)",
+    "Military Action (really simple version)"
+   ],
+   "9": [
+    "Give me the short version!",
+    "Give me the longer version!"
+   ],
+   "10": [
+    "Give me tutoring so simple a mere child could understand!",
+    "Give me a tutoring so simple a mere child could understand!",
+    "Give me the short version!"
+   ],
+   "11": [
+    "I want to see my kingdom reports"
+   ]
+  },
+  "7/tutorial/11": {
+   "1": [
+    "View general report"
+   ],
+   "2": [
+    "View income report"
+   ],
+   "3": [
+    "View expense report"
+   ],
+   "4": [
+    "View law report"
+   ],
+   "5": [
+    "View recruitment report"
+   ],
+   "6": [
+    "View caravan report"
+   ],
+   "7": [
+    "View wages report"
+   ],
+   "8": [
+    "View major event report"
+   ],
+   "9": [
+    "View battle report"
+   ]
+  },
+  "7/council": {
+   "1": [
+    "Ask a question about finances and harvest"
+   ],
+   "2": [
+    "Ask a question about other groups and kingdoms"
+   ],
+   "3": [
+    "Ask a question about military matters"
+   ],
+   "4": [
+    "Ask a question about the wider realm"
+   ],
+   "5": [
+    "Ask something else"
+   ],
+   "6": [
+    "Dismiss a member from the meeting"
+   ],
+   "7": [
+    "Trap door options"
+   ],
+   "0": [
+    "End the Meeting"
+   ]
+  },
+  "8": {
+   "1": [
+    "Watch a fight (",
+    "Try to get in to watch a fight (You don't have the",
+    "Watch a fight"
+   ],
+   "2": [
+    "Bet on a fight (",
+    "Bet on a fight (Win 1.5x your bet)"
+   ],
+   "3": [
+    "Speak to a local patron of the Pit",
+    "Watch the Grand Champion challenge",
+    "Grand Champion"
+   ],
+   "4": [
+    "Speak to the Pit Owner",
+    "Speak to a local patron of the Arena",
+    "Watch fights events all at once",
+    "Watch fights moment by moment"
+   ],
+   "5": [
+    "Watch fights events all at once",
+    "Watch fights moment by moment",
+    "Speak to the Arena Owner",
+    "Set Arena Rules"
+   ],
+   "6": [
+    "Attack the Pit",
+    "Watch fights events all at once",
+    "Watch fights moment by moment",
+    "Arena Upgrades",
+    "Set Arena Rules",
+    "Tournaments"
+   ],
+   "7": [
+    "Attack the Arena",
+    "Tournaments",
+    "Watch a beast fight",
+    "Arena Upgrades",
+    "Visit the Hall of Fame"
+   ],
+   "8": [
+    "Visit the Hall of Fame",
+    "Destroy the Pit",
+    "Watch a beast fight",
+    "Set Arena Rules"
+   ],
+   "9": [
+    "Attack the Arena",
+    "Destroy the Arena",
+    "Arena Upgrades"
+   ],
+   "10": [
+    "Watch a beast fight"
+   ],
+   "11": [
+    "Destroy the Arena"
+   ],
+   "12": [
+    "Host a custom arena fight"
+   ]
+  },
+  "8/champion": {
+   "1": [
+    "Watch Grand Champion Fight"
+   ],
+   "2": [
+    "Bet on Grand Champion Fight (win double your bet)"
+   ],
+   "3": [
+    "Challenge the Grand Champion"
+   ],
+   "4": [
+    "Grand Champion Statistics"
+   ],
+   "5": [
+    "Hire the Grand Champion as one of your personal champions"
+   ],
+   "6": [
+    "Anoint the Grand Champion (cost 250 gold)"
+   ],
+   "7": [
+    "Invite the Grand Champion to live in his newly built Quarters",
+    "Invite the Grand Champion to live in his newly built Manor",
+    "Invite the Grand Champion to live in his newly built Palace"
+   ],
+   "8": [
+    "Depose Grand Champion",
+    "Have the Grand Champion executed"
+   ],
+   "9": [
+    "Pay Grand Champion to fight again (250 gold)",
+    "Pay Grand Champion to fight again (500 gold)",
+    "Pay Grand Champion to fight again (1000 gold)",
+    "Pay Grand Champion to fight again (1500 gold)",
+    "Give the Dumble Staff to your grand champion '"
+   ],
+   "10": [
+    "Have the Grand Champion executed"
+   ],
+   "11": [
+    "Give the Dumble Staff to your grand champion '"
+   ]
+  },
+  "8/tournaments": {
+   "1": [
+    "Commoners Tournament (2k)"
+   ],
+   "2": [
+    "Arrange an 8 Man Tournament (3k)"
+   ],
+   "3": [
+    "Arrange a 16 Man Tournament (6k)"
+   ],
+   "4": [
+    "Arrange a 32 Man Tournament (10k)"
+   ],
+   "5": [
+    "Declare a Grand Tournament (15k)"
+   ],
+   "6": [
+    "Arrange a Slave Gauntlet (Costs 8 Slave Soldiers)"
+   ],
+   "7": [
+    "View Champion Roster"
+   ]
+  },
+  "8/rules": {
+   "1": [
+    "Cost to watch a fight (current fee"
+   ],
+   "2": [
+    "Set the wins required to be entered into a Tournament (currently"
+   ],
+   "3": [
+    "Disable Arena Fighters being entered into the Tournament through wins",
+    "Enable Arena Fighters being entered into the Tournament through wins"
+   ],
+   "4": [
+    "Wipe The Hall of Fame Records"
+   ],
+   "5": [
+    "Seal the Arena Spike Pit",
+    "Open the Arena Spike Pit"
+   ]
+  },
+  "8/upgrades": {
+   "1": [
+    "Upgrade Pit to Little Arena (40000 gold)",
+    "Upgrade Little Arena to Arena (60000 gold)",
+    "Upgrade Arena to Grand Arena (90000 gold)",
+    "Upgrade Grand Arena to Colossal Arena (120000 gold)"
+   ],
+   "2": [
+    "Construct Arena Guard Posts (10k) (Significantly reduces crowd interference)"
+   ],
+   "3": [
+    "Hire Grand Champion Elite Guards (3k) (100x harder for assassins to kill champ)",
+    "Hire Grand Champion City Guards (1k) (10x harder for assassins to kill champ)",
+    "Hire Grand Champion Militia Guards (500) (2x harder for assassins to kill champ)"
+   ],
+   "4": [
+    "Construct Beast Cages (45k)"
+   ],
+   "5": [
+    "Construct Arena Spike Pits (60k)"
+   ]
+  },
+  "8/hall-of-fame": {
+   "1": [
+    "Look at the statues of the hall of fame champions"
+   ]
+  },
+  "9": {
+   "1": [
+    "Withdraw"
+   ],
+   "2": [
+    "Deposit"
+   ],
+   "3": [
+    "Withdraw All"
+   ],
+   "4": [
+    "Deposit All"
+   ],
+   "5": [
+    "Inquire about a loan"
+   ],
+   "6": [
+    "Inspect the Bank"
+   ],
+   "7": [
+    "Raid the Bank"
+   ]
+  },
+  "9/5": {
+   "1": [
+    "Take out a Loan (choose how much) (20% charge 2% yearly)",
+    "Take out a Loan"
+   ],
+   "2": [
+    "How do loans work?",
+    "Pay back some or all of your Loan"
+   ],
+   "3": [
+    "How do loans work?"
+   ]
+  },
+  "9/6": {
+   "1": [
+    "View your vault"
+   ],
+   "2": [
+    "Speak to a bank teller"
+   ],
+   "3": [
+    "Assess the bank guard force"
+   ]
+  },
+  "10": {
+   "1": [
+    "Prison"
+   ],
+   "2": [
+    "Library",
+    "Grand Library"
+   ],
+   "3": [
+    "Artifact Hall",
+    "Grand Artifact Hall"
+   ],
+   "4": [
+    "Explorers' Guild",
+    "Grand Explorers Guild"
+   ],
+   "5": [
+    "Training Ground",
+    "Barracks",
+    "Grand Barracks",
+    "Imperial Grand Barracks"
+   ],
+   "6": [
+    "Hall of",
+    "Hall of Order"
+   ],
+   "7": [
+    "Visit your Monster Pit"
+   ],
+   "8": [
+    "Goblin Hut",
+    "Goblin Huts",
+    "Small Goblin Commune",
+    "Goblin Commune",
+    "Small Goblin Village",
+    "Goblin Village",
+    "Large Goblin Village",
+    "Small Goblin Hamlet",
+    "Goblin Hamlet",
+    "Large Goblin Hamlet",
+    "Small Goblin Town",
+    "Goblin Town",
+    "Large Goblin Town",
+    "Small Goblin City",
+    "Goblin City",
+    "Large Goblin City",
+    "Goblin Megacity",
+    "Huge Goblin Megacity",
+    "Goblin City-State",
+    "Huge Goblin City-State",
+    "You don't have a goblin settlement"
+   ],
+   "9": [
+    "Visit the Grand Golden Spire of Knowledge"
+   ],
+   "10": [
+    "Visit the Terraton Catapult"
+   ],
+   "11": [
+    "Visit your Necromancer Altar (",
+    "Visit your Necromancer Altar"
+   ],
+   "0": [
+    "Exit"
+   ]
+  },
+  "10/1": {
+   "1": [
+    "How many prisoners do I have?"
+   ],
+   "2": [
+    "Order two prisoners to fight to the death"
+   ],
+   "3": [
+    "View the prison labour yard"
+   ],
+   "4": [
+    "Speak to a prisoner"
+   ],
+   "5": [
+    "Change prison rules"
+   ],
+   "6": [
+    "Upgrade the prison"
+   ],
+   "7": [
+    "Re-Open the Prison",
+    "Close the prison"
+   ]
+  },
+  "10/1/5": {
+   "1": [
+    "Re-Open the Prison",
+    "Close the Prison (Set prisoners free)"
+   ],
+   "2": [
+    "Declare Mass Execution Law (Keeps prison population low)",
+    "End Mass Execution Law"
+   ],
+   "3": [
+    "Declare Rehabilitation Law (1k gold per turn)",
+    "End Rehabilitation Law"
+   ],
+   "4": [
+    "Allow Overzealous Arrests (more prisoners per turn)",
+    "Revoke Overzealous Arrests"
+   ]
+  },
+  "10/1/6": {
+   "1": [
+    "Extend the Prison (10k) (+500 maximum prisoners)",
+    "Extend the Prison (20k) (+1000 maximum prisoners)",
+    "Extend the Prison (30k) (+2500 maximum prisoners)"
+   ],
+   "5": [
+    "Extend the Prison (40k) (+5000 maximum prisoners)",
+    "Extend the Prison (50k) (+5000 maximum prisoners)",
+    "Extend the Prison (60k) (+10000 maximum prisoners)",
+    "Extend the Prison (70k) (+15000 maximum prisoners)",
+    "Extend the Prison (80k) (+20000 maximum prisoners)",
+    "Extend the Prison (90k) (+20000 maximum prisoners)",
+    "Extend the Prison (100k) (+20000 maximum prisoners)"
+   ],
+   "2": [
+    "Prison Labour Yard (10k) (Earn income from prisoners)"
+   ],
+   "3": [
+    "Basic whips for prison guards (3k) (50% more income from prisoners)",
+    "Steel tipped whips for prison guards (5k) (Double income from prisoners)"
+   ]
+  },
+  "10/2": {
+   "1": [
+    "Business Section"
+   ],
+   "2": [
+    "Travel Section"
+   ],
+   "3": [
+    "Fiction Section"
+   ],
+   "4": [
+    "Biography Section"
+   ],
+   "5": [
+    "Humour Section"
+   ],
+   "6": [
+    "Reference Section"
+   ]
+  },
+  "10/3": {
+   "1": [
+    "Sceptre of the Goblin God"
+   ],
+   "2": [
+    "Zeberfan the Magic Sack"
+   ],
+   "3": [
+    "Orb of Chaos",
+    "Orb of Chaos (x"
+   ],
+   "4": [
+    "Dusty Ancient Plague Box",
+    "Opened Ancient Plague Box",
+    "Dead Plague Box"
+   ],
+   "5": [
+    "Fragment of Doomstone"
+   ],
+   "6": [
+    "Gauntlet of Frost"
+   ],
+   "7": [
+    "Demon Shield"
+   ],
+   "8": [
+    "Horn of Demons"
+   ],
+   "9": [
+    "Great Staff of Dumble"
+   ],
+   "10": [
+    "Ancient Scythe of Fertility"
+   ],
+   "11": [
+    "Golden Telescope"
+   ],
+   "12": [
+    "Fragment of the Stone of Denland"
+   ],
+   "13": [
+    "Stone of Talents",
+    "Remains of the Stone of Talents"
+   ],
+   "14": [
+    "Talisman of Brothers"
+   ],
+   "15": [
+    "(campaign specific)"
+   ],
+   "16": [
+    "Friend of the Fearful"
+   ],
+   "17": [
+    "'101 Cruel Ways to Rule' Tome"
+   ],
+   "18": [
+    "Seer Stone"
+   ]
+  },
+  "10/4": {
+   "1": [
+    "Tell me about the regions of the land"
+   ],
+   "2": [
+    "Tell me about the North"
+   ],
+   "3": [
+    "Tell me about the East"
+   ],
+   "4": [
+    "Tell me about the South"
+   ],
+   "5": [
+    "Tell me about the West"
+   ],
+   "6": [
+    "Tell me about other places"
+   ],
+   "7": [
+    "Make the guild automatically explore the lands",
+    "Stop the guild automatically exploring the lands"
+   ]
+  },
+  "10/5": {
+   "1": [
+    "Upgrade to a Barracks (50k)",
+    "Upgrade to a Grand Barracks (100k)",
+    "Train Bandits into soldiers (5 gold each)"
+   ],
+   "2": [
+    "Train Bandits into soldiers (15 gold each)",
+    "Train Tribals into soldiers (10 gold each)"
+   ],
+   "3": [
+    "Train Tribals into Berserkers (15 gold each)",
+    "Train Tribals into Berserkers (5 gold each)"
+   ],
+   "4": [
+    "Train Bandits into peasants (3 gold each)"
+   ],
+   "5": [
+    "Train Soldiers into Knights (200 gold each)"
+   ],
+   "6": [
+    "Train Goblin Berserkers into soldiers (5 gold each)"
+   ]
+  },
+  "10/6": {
+   "1": [
+    "Form an Order of Knights (req. 10 knights + 5k)",
+    "Visit"
+   ]
+  },
+  "10/7": {
+   "1": [
+    "Inspect your monsters",
+    "Inspect your monster"
+   ],
+   "2": [
+    "Speak to your monster trainer",
+    "Hire a monster trainer (2 available)",
+    "Hire a monster trainer (1 available)"
+   ],
+   "3": [
+    "Send out an expedition to capture a monster (1 knight and 5 soldiers)"
+   ],
+   "4": [
+    "Send for the monster trader"
+   ],
+   "5": [
+    "Arrange a fight between your own monsters"
+   ],
+   "6": [
+    "Call forward a challenger ("
+   ],
+   "7": [
+    "Have a monster fight the arena grand champion"
+   ],
+   "8": [
+    "Warbeast Harnesses (1500 Gold) (Send your monsters to War)",
+    "Buy Warbeast Armour for",
+    "Buy Warbeast Armour for your first monster",
+    "View Warbeast Armour for",
+    "View Warbeast Armour for your first monster"
+   ],
+   "9": [
+    "Buy Warbeast Armour for",
+    "Buy Warbeast Armour for your second monster",
+    "View Warbeast Armour for",
+    "View Warbeast Armour for your second monster"
+   ],
+   "10": [
+    "Buy Warbeast Armour for",
+    "Buy Warbeast Armour for your third monster",
+    "View Warbeast Armour for",
+    "View Warbeast Armour for your third monster"
+   ]
+  },
+  "10/8": {
+   "1": [
+    "Goblin Huts (1500) (+0-2 goblins joining you each turn)",
+    "Small Goblin Commune (3k) (+0-4 goblins joining you each turn)",
+    "Goblin Commune (6k) (+0-6 goblins joining you each turn)",
+    "Small Goblin Village (10k) (+0-10 goblins joining you each turn)",
+    "Goblin Village (15k) (+0-15 goblins joining you each turn)",
+    "Large Goblin Village (20k) (+0-25 goblins joining you each turn)",
+    "Small Goblin Hamlet (30k) (+0-35 goblins joining you each turn)",
+    "Goblin Hamlet (40k) (+0-45 goblins joining you each turn)",
+    "Large Goblin Hamlet (55k) (+0-60 goblins joining you each turn)",
+    "Small Goblin Town (70k) (+0-80 goblins joining you each turn)",
+    "Goblin Town (100k) (+0-120 goblins joining you each turn)",
+    "Large Goblin Town (135k) (+0-150 goblins joining you each turn)",
+    "Small Goblin City (150k) (+0-200 goblins joining you each turn)",
+    "Goblin City (200k) (+0-250 goblins joining you each turn)",
+    "Large Goblin City (250k) (+0-350 goblins joining you each turn)",
+    "Goblin Megacity (350k) (+0-500 goblins joining you each turn)",
+    "Huge Goblin Megacity (500k) (+0-750 goblins joining you each turn)",
+    "Goblin City-State (750k) (+0-1000 goblins joining you each turn)",
+    "Huge Goblin City-State (1m) (+0-2500 goblins joining you each turn)"
+   ]
+  },
+  "10/9": {
+   "1": [
+    "Work on increasing the intelligence of a savage realm"
+   ],
+   "2": [
+    "Work on increasing the strength of your people"
+   ],
+   "3": [
+    "Work on improving the economics of your realm"
+   ],
+   "4": [
+    "Work on understanding the fundementals of existence"
+   ],
+   "5": [
+    "Work on whatever you want and lets see what we can discover"
+   ],
+   "0": [
+    "I don't know we'll talk about it later"
+   ]
+  },
+  "10/10": {
+   "1": [
+    "Load the Catapult"
+   ]
+  },
+  "10/11": {
+   "1": [
+    "Raise your Unawoken Corpses"
+   ]
+  },
+  "11": {
+   "1": [
+    "View Simple Report from last year"
+   ],
+   "2": [
+    "View Advanced Report from last year"
+   ],
+   "3": [
+    "View and modify Custom Report from last year"
+   ],
+   "4": [
+    "Change End of Turn report settings"
+   ],
+   "5": [
+    "View Your Troop Count"
+   ],
+   "6": [
+    "Free Slaves and Slave Soldiers"
+   ],
+   "7": [
+    "Replace Kingdom Symbol"
+   ],
+   "8": [
+    "View Faction Rankings"
+   ],
+   "9": [
+    "What is the status of my questing knights"
+   ],
+   "10": [
+    "Stop asking I want to resurrect arena fighters",
+    "Allow me to resurrect arena fighters"
+   ]
+  },
+  "11/7": {
+   "1": [
+    "Change the Symbol"
+   ]
+  },
+  "11/4": {
+   "1": [
+    "I want to be shown the Simple Report each year"
+   ],
+   "2": [
+    "I want to be shown the Advanced Report each year"
+   ],
+   "3": [
+    "I want to be shown my Custom Report each year"
+   ],
+   "4": [
+    "I want to see a menu where I can view each report each year"
+   ],
+   "0": [
+    "Move on"
+   ]
+  },
+  "11/3": {
+   "1": [
+    "Customise the report"
+   ],
+   "2": [
+    "View the Customised Report"
+   ],
+   "0": [
+    "Go Back"
+   ]
+  },
+  "11/3/1": {
+   "1": [
+    "Tributes and Tax (Currently advanced)",
+    "Tributes and Tax (Currently simple)",
+    "Tributes and Tax (Currently disabled)"
+   ],
+   "2": [
+    "Pillage Reports (Currently advanced)",
+    "Pillage Reports (Currently simple)",
+    "Pillage Reports (Currently disabled)"
+   ],
+   "3": [
+    "Mining Reports (Currently advanced)",
+    "Mining Reports (Currently simple)",
+    "Mining Reports (Currently disabled)"
+   ],
+   "4": [
+    "Caravan Reports (Currently advanced)",
+    "Caravan Reports (Currently simple)",
+    "Caravan Reports (Currently disabled)"
+   ],
+   "5": [
+    "Harvest Reports (Currently advanced)",
+    "Harvest Reports (Currently disabled)"
+   ],
+   "6": [
+    "Prison Labour Reports (Currently advanced)",
+    "Prison Labour Reports (Currently disabled)"
+   ],
+   "7": [
+    "Bank Interest Report (Currently advanced)",
+    "Bank Interest Report (Currently disabled)"
+   ],
+   "8": [
+    "Expenses Report (Currently advanced)",
+    "Expenses Report (Currently simple)",
+    "Expenses Report (Currently disabled)"
+   ],
+   "9": [
+    "Staff Wage Report (Currently advanced)",
+    "Staff Wage Report (Currently simple)",
+    "Staff Wage Report (Currently disabled)"
+   ],
+   "10": [
+    "Staff Training Cost Report (Currently advanced)",
+    "Staff Training Cost Report (Currently simple)",
+    "Staff Training Cost Report (Currently disabled)"
+   ],
+   "11": [
+    "Robbed Report (Currently advanced)",
+    "Robbed Report (Currently simple)",
+    "Robbed Report (Currently disabled)"
+   ],
+   "12": [
+    "Troop Report (Currently advanced)",
+    "Troop Report (Currently only showing good reports)",
+    "Troop Report (Currently only showing bad reports)",
+    "Troop Report (Currently disabled)"
+   ],
+   "13": [
+    "Staff Training Report (Currently advanced)",
+    "Staff Training Report (Currently only showing success reports)",
+    "Staff Training Report (Currently only showing fail reports)",
+    "Staff Training Report (Currently disabled)"
+   ],
+   "14": [
+    "World Event Report (Currently advanced)",
+    "World Event Report (Currently only showing good events)",
+    "World Event Report (Currently only showing bad events)",
+    "World Event Report (Currently disabled)",
+    "World Event Report (Currently only showing neutral events)",
+    "World Event Report (Currently only showing bad and neutral events)",
+    "World Event Report (Currently only showing good and neutral events)",
+    "World Event Report (Currently only showing good and bad events)"
+   ],
+   "15": [
+    "Spy Reports (Currently advanced)",
+    "Spy Reports (Currently disabled)"
+   ],
+   "16": [
+    "Battle Report (Currently advanced)",
+    "Battle Report (Currently only showing victorious battles)",
+    "Battle Report (Currently only showing lost battles)",
+    "Battle Report (Currently disabled)",
+    "Battle Report (Currently only showing neutral battles)",
+    "Battle Report (Currently only showing lost and neutral battles)",
+    "Battle Report (Currently only showing victorious and neutral battles)",
+    "Battle Report (Currently only showing victorious and lost battles)"
+   ],
+   "17": [
+    "Plague Reports (Currently advanced)",
+    "Plague Reports (Currently disabled)"
+   ],
+   "18": [
+    "Total Financial Summary (Currently advanced)",
+    "Total Financial Summary (Currently disabled)"
+   ],
+   "19": [
+    "Public Opinion Reports (Currently advanced)",
+    "Public Opinion (Currently simple)",
+    "Public Opinion (Currently disabled)"
+   ],
+   "0": [
+    "Go Back"
+   ]
+  },
+  "11/8": {
+   "1": [
+    "Richest Faction    :"
+   ],
+   "2": [
+    "Most Overall Troops:"
+   ],
+   "3": [
+    "Most Territory     :"
+   ],
+   "4": [
+    "Most Tier 1 Units (Peasants)  :"
+   ],
+   "5": [
+    "Most Tier 2 Units (Soldiers)  :"
+   ],
+   "6": [
+    "Most Tier 3 Units (Knights)   :"
+   ],
+   "7": [
+    "Most Densely Populated Faction:"
+   ]
+  }
+ },
+ "fields": {
+  "Year": [
+   13455604,
+   "int"
+  ],
+  "GameStartYear": [
+   16758292,
+   "int"
+  ],
+  "YourKingdomName": [
+   16759648,
+   "string"
+  ],
+  "YourGold": [
+   13455584,
+   "int"
+  ],
+  "BankGold": [
+   16736484,
+   "int"
+  ],
+  "YourLand": [
+   13455436,
+   "int"
+  ],
+  "YourMen": [
+   16736548,
+   "int"
+  ],
+  "PublicOpinion": [
+   13455380,
+   "int"
+  ],
+  "YourName": [
+   16756256,
+   "string"
+  ],
+  "YourTitle": [
+   16759424,
+   "string"
+  ],
+  "YourPeasants": [
+   13455500,
+   "int"
+  ],
+  "YourSoldiers": [
+   13455504,
+   "int"
+  ],
+  "YourKnights": [
+   13455508,
+   "int"
+  ],
+  "YourBandits": [
+   16736588,
+   "int"
+  ],
+  "YourTribal": [
+   16736592,
+   "int"
+  ],
+  "YourTribalBerserk": [
+   16736596,
+   "int"
+  ],
+  "Recruiters": [
+   16736812,
+   "int"
+  ],
+  "Aslave": [
+   16741708,
+   "int"
+  ],
+  "ASsoldier": [
+   16741704,
+   "int"
+  ],
+  "ADemon": [
+   16742780,
+   "int"
+  ],
+  "AvPeasants": [
+   16741676,
+   "int"
+  ],
+  "AvSoldiers": [
+   16741672,
+   "int"
+  ],
+  "AvKnights": [
+   16741680,
+   "int"
+  ],
+  "MilitiaUnitCost": [
+   16753932,
+   "int"
+  ],
+  "SoldierUnitCost": [
+   13456044,
+   "int"
+  ],
+  "KnightUnitCost": [
+   13456048,
+   "int"
+  ],
+  "GoblinUnitCost": [
+   13455908,
+   "int"
+  ],
+  "SoldierWage": [
+   13455636,
+   "int"
+  ],
+  "KnightWage": [
+   13455640,
+   "int"
+  ],
+  "AutoRecruitmentSetup": [
+   16765180,
+   "int"
+  ],
+  "AutoPeasantOrder": [
+   16765088,
+   "int"
+  ],
+  "AutoSoldierOrder": [
+   16765092,
+   "int"
+  ],
+  "AutoKnightOrder": [
+   16765096,
+   "int"
+  ],
+  "AutoBanditOrder": [
+   16765104,
+   "int"
+  ],
+  "AutoGoblinOrder": [
+   16765100,
+   "int"
+  ],
+  "AutoHireMilitia": [
+   16765112,
+   "int"
+  ],
+  "AutoHireLocalSoldiers": [
+   16765120,
+   "int"
+  ],
+  "AutoHireLocalKnights": [
+   16765140,
+   "int"
+  ],
+  "AutoHireBlackmarketScum": [
+   16765116,
+   "int"
+  ],
+  "AutoTakeFreePeasants": [
+   16765108,
+   "int"
+  ],
+  "MercLand": [
+   13455464,
+   "int"
+  ],
+  "ForeignMercenaryHall": [
+   16756088,
+   "int"
+  ],
+  "MercenaryRestHall": [
+   16758276,
+   "int"
+  ],
+  "DiplomatName": [
+   16744096,
+   "string"
+  ],
+  "DiplomatSkill": [
+   13455672,
+   "int"
+  ],
+  "DiplomatWage": [
+   13455664,
+   "int"
+  ],
+  "DiplomatTrain": [
+   16744844,
+   "int"
+  ],
+  "GeneralName": [
+   16747744,
+   "string"
+  ],
+  "GeneralSkill": [
+   13455712,
+   "int"
+  ],
+  "GeneralWage": [
+   13455716,
+   "int"
+  ],
+  "GeneralTrain": [
+   16748056,
+   "int"
+  ],
+  "SpymasterName": [
+   16744960,
+   "string"
+  ],
+  "SpymasterSkill": [
+   16744828,
+   "int"
+  ],
+  "SpymasterWage": [
+   16744832,
+   "int"
+  ],
+  "StewardName": [
+   16745344,
+   "string"
+  ],
+  "StewardSkill": [
+   16744868,
+   "int"
+  ],
+  "StewardWage": [
+   16744864,
+   "int"
+  ],
+  "JesterName": [
+   16745792,
+   "string"
+  ],
+  "JesterSkill": [
+   16746144,
+   "int"
+  ],
+  "JesterWage": [
+   16746148,
+   "int"
+  ],
+  "GameMasterName": [
+   16753440,
+   "string"
+  ],
+  "GameMasterSkill": [
+   16753892,
+   "int"
+  ],
+  "GameMasterWage": [
+   16753884,
+   "int"
+  ],
+  "CourtBardName": [
+   16755136,
+   "string"
+  ],
+  "CourtBardSkill": [
+   16755296,
+   "int"
+  ],
+  "CourtBardWage": [
+   16755300,
+   "int"
+  ],
+  "GlobalBanditLevel": [
+   16761428,
+   "int"
+  ],
+  "RebelPeasants": [
+   13455512,
+   "int"
+  ],
+  "RebelSoldiers": [
+   13455516,
+   "int"
+  ],
+  "RebelGold": [
+   13455588,
+   "int"
+  ],
+  "RebelLand": [
+   13455440,
+   "int"
+  ],
+  "RebTruce": [
+   16742788,
+   "int"
+  ],
+  "Bandit": [
+   13455520,
+   "int"
+  ],
+  "BanditWarlord": [
+   13455524,
+   "int"
+  ],
+  "BanditGold": [
+   13455592,
+   "int"
+  ],
+  "BanditLand": [
+   13455444,
+   "int"
+  ],
+  "BanditTruce": [
+   16736524,
+   "int"
+  ],
+  "KrutLand": [
+   13455448,
+   "int"
+  ],
+  "KrutGold": [
+   13455596,
+   "int"
+  ],
+  "ErakLand": [
+   13455452,
+   "int"
+  ],
+  "ErakGold": [
+   13455600,
+   "int"
+  ],
+  "MilitiaLeaderName": [
+   16753760,
+   "string"
+  ],
+  "MilitiaLeaderStats": [
+   16753928,
+   "int"
+  ],
+  "GamblingTax": [
+   16736520,
+   "int"
+  ],
+  "BankTax": [
+   16736536,
+   "int"
+  ],
+  "LandTax": [
+   16736460,
+   "int"
+  ],
+  "ArenaSubs": [
+   16736516,
+   "int"
+  ],
+  "MilitiaSubs": [
+   16754032,
+   "int"
+  ],
+  "ForcefulEnlist": [
+   16736500,
+   "int"
+  ],
+  "NoTrain": [
+   16736528,
+   "int"
+  ],
+  "GoblinScourge": [
+   16736540,
+   "int"
+  ],
+  "BanditScourge": [
+   16736532,
+   "int"
+  ],
+  "NoSlavery": [
+   16736512,
+   "int"
+  ],
+  "PoorAlms": [
+   16755200,
+   "int"
+  ],
+  "OutlawMerc": [
+   16736800,
+   "int"
+  ],
+  "MilitiaLaw": [
+   16742956,
+   "int"
+  ],
+  "PillageLaw": [
+   16755232,
+   "int"
+  ],
+  "BreathingTax": [
+   16755240,
+   "int"
+  ],
+  "WalkingTax": [
+   16755244,
+   "int"
+  ],
+  "BanditHireLaw": [
+   16756840,
+   "int"
+  ],
+  "Prison": [
+   13455736,
+   "int"
+  ],
+  "AslonaCurfew": [
+   16755236,
+   "int"
+  ],
+  "MassExecute": [
+   16752812,
+   "int"
+  ],
+  "RehabPrison": [
+   16752816,
+   "int"
+  ],
+  "ForceHats": [
+   16756040,
+   "int"
+  ],
+  "Overzeal": [
+   16755896,
+   "int"
+  ],
+  "LongerHarvest": [
+   16736508,
+   "int"
+  ],
+  "GobCel": [
+   16742880,
+   "int"
+  ],
+  "MercGrant": [
+   16740076,
+   "int"
+  ],
+  "Celebration": [
+   16755952,
+   "int"
+  ],
+  "ForgiveOutlaws": [
+   16736504,
+   "int"
+  ],
+  "TaxTax": [
+   16758964,
+   "int"
+  ],
+  "LoveLaw": [
+   16756048,
+   "int"
+  ],
+  "GoldRoadGuards": [
+   16761236,
+   "int"
+  ],
+  "PAL": [
+   16742932,
+   "int"
+  ],
+  "Armoury": [
+   16741660,
+   "int"
+  ],
+  "TrainingGround": [
+   16736580,
+   "int"
+  ],
+  "MercenaryTrainPost": [
+   16743100,
+   "int"
+  ],
+  "MilitiaCouncilChambers": [
+   16758344,
+   "int"
+  ],
+  "RecruitmentSigns": [
+   16758328,
+   "int"
+  ],
+  "MilitiaRecruitmentSigns": [
+   16758340,
+   "int"
+  ],
+  "HarvestShrine": [
+   16736428,
+   "int"
+  ],
+  "HarvestTools": [
+   16758388,
+   "int"
+  ],
+  "BetterMining": [
+   16756068,
+   "int"
+  ],
+  "RoadUpgrade": [
+   16758972,
+   "int"
+  ],
+  "TradePost": [
+   16756064,
+   "int"
+  ],
+  "TributeCollectionPost": [
+   16760204,
+   "int"
+  ],
+  "TaxOffice": [
+   16756060,
+   "int"
+  ],
+  "PrisonLabourYard": [
+   16756128,
+   "int"
+  ],
+  "SlaversGuild": [
+   16756072,
+   "int"
+  ],
+  "TerraformersGuild": [
+   16756708,
+   "int"
+  ],
+  "RecruitHall": [
+   16756704,
+   "int"
+  ],
+  "MarketFavour": [
+   16760184,
+   "int"
+  ],
+  "ForeignMercSign": [
+   16760208,
+   "int"
+  ],
+  "NobleQuarters": [
+   16736420,
+   "int"
+  ],
+  "EmissaryGuild": [
+   16764424,
+   "int"
+  ],
+  "SlaverWalls": [
+   16759084,
+   "int"
+  ],
+  "SlaveTrainPen": [
+   16761392,
+   "int"
+  ],
+  "EXG": [
+   16742888,
+   "int"
+  ],
+  "OOK": [
+   16742964,
+   "int"
+  ],
+  "NutGuard": [
+   16763776,
+   "int"
+  ],
+  "ChampionBattleBuffMod": [
+   16765192,
+   "int"
+  ],
+  "MilitiaWeapons": [
+   16758352,
+   "int"
+  ],
+  "PrisonWhips": [
+   16758956,
+   "int"
+  ],
+  "GrandChampionHome": [
+   16736492,
+   "int"
+  ],
+  "Monument": [
+   16736432,
+   "int"
+  ],
+  "YourGoblinArea": [
+   16758372,
+   "int"
+  ],
+  "GoblinCatcherUpgrade": [
+   16764584,
+   "int"
+  ],
+  "BankerTons": [
+   16765012,
+   "int"
+  ],
+  "GAH": [
+   16742968,
+   "int"
+  ],
+  "KingStatue": [
+   16743120,
+   "int"
+  ],
+  "MoonDoor": [
+   16758932,
+   "int"
+  ],
+  "MonsterPit": [
+   16759088,
+   "int"
+  ],
+  "ClimbingPicks": [
+   16760200,
+   "int"
+  ],
+  "OldTrails": [
+   16764712,
+   "int"
+  ],
+  "ScoutRangeUpgrade": [
+   16765084,
+   "int"
+  ],
+  "ThroneVisitors": [
+   13455760,
+   "int"
+  ],
+  "MaxVisit": [
+   16763052,
+   "int"
+  ],
+  "ThroneRoomLevel": [
+   13455904,
+   "int"
+  ],
+  "ThroneRoomBoozer": [
+   16765048,
+   "int"
+  ],
+  "ThroneRoomSign": [
+   16760196,
+   "int"
+  ],
+  "NoBegging": [
+   16758996,
+   "int"
+  ],
+  "NoComplaints": [
+   16759016,
+   "int"
+  ],
+  "NoBard": [
+   16759028,
+   "int"
+  ],
+  "NoJesters": [
+   16759000,
+   "int"
+  ],
+  "NoGoblins": [
+   16759024,
+   "int"
+  ],
+  "NoRabble": [
+   16753828,
+   "int"
+  ],
+  "JailAll": [
+   16758280,
+   "int"
+  ],
+  "NoCriminals": [
+   16758992,
+   "int"
+  ],
+  "NoEntertain": [
+   16759004,
+   "int"
+  ],
+  "NoSellers": [
+   16759020,
+   "int"
+  ],
+  "NoJoiners": [
+   16759012,
+   "int"
+  ],
+  "ArenaLevel": [
+   16736612,
+   "int"
+  ],
+  "ArenaOwned": [
+   16736608,
+   "int"
+  ],
+  "ArenaOwnerName": [
+   16757728,
+   "string"
+  ],
+  "ArenaEntry": [
+   13455496,
+   "int"
+  ],
+  "TotalArenaFights": [
+   13456092,
+   "int"
+  ],
+  "ArenaFund": [
+   13455376,
+   "int"
+  ],
+  "ArenaGuard": [
+   16743076,
+   "int"
+  ],
+  "TournamentLive": [
+   16736604,
+   "int"
+  ],
+  "GrandChampionName": [
+   16738336,
+   "string"
+  ],
+  "GrandChampionScore": [
+   16736468,
+   "int"
+  ],
+  "ChampionWins": [
+   16738116,
+   "int"
+  ],
+  "UnownedTourney": [
+   16759864,
+   "int"
+  ],
+  "ChampionGuard": [
+   16744784,
+   "int"
+  ],
+  "BeastCage": [
+   16742940,
+   "int"
+  ],
+  "ArenaPit": [
+   16746396,
+   "int"
+  ],
+  "ArenaOwnerBets": [
+   13456008,
+   "int"
+  ],
+  "PlaybyPlay": [
+   16756008,
+   "int"
+  ],
+  "LoanedGold": [
+   16736796,
+   "int"
+  ],
+  "BankGuards": [
+   13455676,
+   "int"
+  ],
+  "GainedIntrest": [
+   16762952,
+   "int"
+  ],
+  "MaximumPrisoners": [
+   13455804,
+   "int"
+  ],
+  "BanditPrisoner": [
+   16736760,
+   "int"
+  ],
+  "Library": [
+   16746288,
+   "int"
+  ],
+  "MonfortTribute": [
+   16753976,
+   "int"
+  ],
+  "MonfortRule": [
+   16753980,
+   "int"
+  ],
+  "MonfortOre": [
+   16746336,
+   "int"
+  ],
+  "ShallowrockTribute": [
+   16755212,
+   "int"
+  ],
+  "HarlawStationedTroops": [
+   16753988,
+   "int"
+  ],
+  "TotalBanditPrisoner": [
+   16736424,
+   "int"
+  ],
+  "BeastArmour1": [
+   16764404,
+   "int"
+  ],
+  "BeastArmour2": [
+   16764408,
+   "int"
+  ],
+  "BeastArmour3": [
+   16764412,
+   "int"
+  ],
+  "WarbeastHarness": [
+   16764396,
+   "int"
+  ],
+  "TotalTaxGold": [
+   16761752,
+   "int"
+  ],
+  "TotalTributeGold": [
+   16761768,
+   "int"
+  ],
+  "TotalCaravanGold": [
+   16761744,
+   "int"
+  ],
+  "TotalMineIncome": [
+   16761776,
+   "int"
+  ],
+  "TotalWagesGold": [
+   16761800,
+   "int"
+  ],
+  "TotalRobbedGold": [
+   16761832,
+   "int"
+  ],
+  "TotalExpenseGold": [
+   16761816,
+   "int"
+  ],
+  "TotalLocationGold": [
+   16761764,
+   "int"
+  ],
+  "TotalOtherIncome": [
+   16761808,
+   "int"
+  ],
+  "QuestingKnight": [
+   16755772,
+   "int"
+  ],
+  "IncomeReport": [
+   16750240,
+   "string"
+  ],
+  "ExpenseReport": [
+   16750272,
+   "string"
+  ],
+  "ReportTribsAndTax": [
+   16761952,
+   "string"
+  ],
+  "ReportBankInterest": [
+   16762304,
+   "string"
+  ],
+  "ReportMining": [
+   16762176,
+   "string"
+  ],
+  "HarvestIncome": [
+   16761888,
+   "string"
+  ],
+  "ReportExpenses": [
+   16762144,
+   "string"
+  ],
+  "ReportRobbed": [
+   16762464,
+   "string"
+  ],
+  "RecruitmentReport": [
+   16750432,
+   "string"
+  ],
+  "ReportTroopGain": [
+   16761984,
+   "string"
+  ],
+  "ReportTroopLoss": [
+   16762016,
+   "string"
+  ],
+  "ReportGoodEvents": [
+   16762048,
+   "string"
+  ],
+  "ReportBadEvents": [
+   16762112,
+   "string"
+  ],
+  "ReportNormEvents": [
+   16762080,
+   "string"
+  ],
+  "GeneralReport": [
+   16750208,
+   "string"
+  ],
+  "MajorEventReport": [
+   16750400,
+   "string"
+  ],
+  "LawReport": [
+   16750464,
+   "string"
+  ],
+  "WagesReport": [
+   16750304,
+   "string"
+  ],
+  "TrainingReport": [
+   16750368,
+   "string"
+  ],
+  "CaravanReport": [
+   16750336,
+   "string"
+  ],
+  "ThroneRoomReport": [
+   16756288,
+   "string"
+  ],
+  "ReportPublicOpGood": [
+   16762560,
+   "string"
+  ],
+  "ReportPublicOpBad": [
+   16762528,
+   "string"
+  ],
+  "ReportRobbedFactions": [
+   16762848,
+   "string"
+  ],
+  "ReportPillage": [
+   16761856,
+   "string"
+  ],
+  "PlagueReport": [
+   16762432,
+   "string"
+  ],
+  "ReportTraining": [
+   16762272,
+   "string"
+  ],
+  "ReportTrainingGood": [
+   16762240,
+   "string"
+  ],
+  "ReportTrainingBad": [
+   16762208,
+   "string"
+  ],
+  "ReadableSpyReport": [
+   16759680,
+   "string"
+  ],
+  "PrisonLabourIncome": [
+   16761920,
+   "string"
+  ],
+  "MN1": [
+   16739136,
+   "string"
+  ],
+  "MLEN1": [
+   16739296,
+   "string"
+  ],
+  "MM1": [
+   16741448,
+   "int"
+  ],
+  "ML1": [
+   13455616,
+   "int"
+  ],
+  "MH1": [
+   16740244,
+   "int"
+  ],
+  "HCOST1": [
+   16740056,
+   "int"
+  ],
+  "MT1": [
+   16744704,
+   "int"
+  ],
+  "MercAssim1": [
+   16761668,
+   "int"
+  ],
+  "MMN1": [
+   16738528,
+   "string"
+  ],
+  "MA1": [
+   16742976,
+   "int"
+  ],
+  "MMA1": [
+   16742980,
+   "int"
+  ],
+  "MMS1": [
+   16740224,
+   "int"
+  ],
+  "MLES1": [
+   16740204,
+   "int"
+  ],
+  "MIC1": [
+   16743052,
+   "int"
+  ],
+  "ACN1": [
+   16738976,
+   "string"
+  ],
+  "ACS1": [
+   16740180,
+   "int"
+  ],
+  "BanditName1": [
+   16738688,
+   "string"
+  ],
+  "BanditLeader1": [
+   16739456,
+   "string"
+  ],
+  "BanditMen1": [
+   16739956,
+   "int"
+  ],
+  "BanditMenWarlord1": [
+   16740012,
+   "int"
+  ],
+  "BanditGold1": [
+   16740036,
+   "int"
+  ],
+  "BanditLand1": [
+   13455476,
+   "int"
+  ],
+  "BanditTruce1": [
+   16741632,
+   "int"
+  ],
+  "Bandit1ARel": [
+   16754060,
+   "int"
+  ],
+  "INA1": [
+   16740960,
+   "string"
+  ],
+  "IRACE1": [
+   16747392,
+   "string"
+  ],
+  "IP1": [
+   16741508,
+   "int"
+  ],
+  "IS1": [
+   16741528,
+   "int"
+  ],
+  "IK1": [
+   16741548,
+   "int"
+  ],
+  "IG1": [
+   16741592,
+   "int"
+  ],
+  "IL1": [
+   16741488,
+   "int"
+  ],
+  "IW1": [
+   16742912,
+   "int"
+  ],
+  "IV1": [
+   16752836,
+   "int"
+  ],
+  "IA1": [
+   16741612,
+   "int"
+  ],
+  "MN2": [
+   16739168,
+   "string"
+  ],
+  "MLEN2": [
+   16739328,
+   "string"
+  ],
+  "MM2": [
+   16741452,
+   "int"
+  ],
+  "ML2": [
+   13455620,
+   "int"
+  ],
+  "MH2": [
+   16740248,
+   "int"
+  ],
+  "HCOST2": [
+   16740060,
+   "int"
+  ],
+  "MT2": [
+   16744708,
+   "int"
+  ],
+  "MercAssim2": [
+   16761672,
+   "int"
+  ],
+  "MMN2": [
+   16738560,
+   "string"
+  ],
+  "MA2": [
+   16742984,
+   "int"
+  ],
+  "MMA2": [
+   16742988,
+   "int"
+  ],
+  "MMS2": [
+   16740228,
+   "int"
+  ],
+  "MLES2": [
+   16740208,
+   "int"
+  ],
+  "MIC2": [
+   16743056,
+   "int"
+  ],
+  "ACN2": [
+   16739008,
+   "string"
+  ],
+  "ACS2": [
+   16740184,
+   "int"
+  ],
+  "BanditName2": [
+   16738720,
+   "string"
+  ],
+  "BanditLeader2": [
+   16739488,
+   "string"
+  ],
+  "BanditMen2": [
+   16739960,
+   "int"
+  ],
+  "BanditMenWarlord2": [
+   16740016,
+   "int"
+  ],
+  "BanditGold2": [
+   16740040,
+   "int"
+  ],
+  "BanditLand2": [
+   13455480,
+   "int"
+  ],
+  "BanditTruce2": [
+   16741636,
+   "int"
+  ],
+  "Bandit2ARel": [
+   16754064,
+   "int"
+  ],
+  "INA2": [
+   16740992,
+   "string"
+  ],
+  "IRACE2": [
+   16747424,
+   "string"
+  ],
+  "IP2": [
+   16741512,
+   "int"
+  ],
+  "IS2": [
+   16741532,
+   "int"
+  ],
+  "IK2": [
+   16741552,
+   "int"
+  ],
+  "IG2": [
+   16741596,
+   "int"
+  ],
+  "IL2": [
+   16741492,
+   "int"
+  ],
+  "IW2": [
+   16742916,
+   "int"
+  ],
+  "IV2": [
+   16752840,
+   "int"
+  ],
+  "IA2": [
+   16741616,
+   "int"
+  ],
+  "MN3": [
+   16739200,
+   "string"
+  ],
+  "MLEN3": [
+   16739360,
+   "string"
+  ],
+  "MM3": [
+   16741456,
+   "int"
+  ],
+  "ML3": [
+   13455624,
+   "int"
+  ],
+  "MH3": [
+   16740252,
+   "int"
+  ],
+  "HCOST3": [
+   16740064,
+   "int"
+  ],
+  "MT3": [
+   16744712,
+   "int"
+  ],
+  "MercAssim3": [
+   16761676,
+   "int"
+  ],
+  "MMN3": [
+   16738592,
+   "string"
+  ],
+  "MA3": [
+   16742992,
+   "int"
+  ],
+  "MMA3": [
+   16742996,
+   "int"
+  ],
+  "MMS3": [
+   16740232,
+   "int"
+  ],
+  "MLES3": [
+   16740212,
+   "int"
+  ],
+  "MIC3": [
+   16743060,
+   "int"
+  ],
+  "ACN3": [
+   16739040,
+   "string"
+  ],
+  "ACS3": [
+   16740188,
+   "int"
+  ],
+  "BanditName3": [
+   16738752,
+   "string"
+  ],
+  "BanditLeader3": [
+   16739520,
+   "string"
+  ],
+  "BanditMen3": [
+   16739964,
+   "int"
+  ],
+  "BanditMenWarlord3": [
+   16740020,
+   "int"
+  ],
+  "BanditGold3": [
+   16740044,
+   "int"
+  ],
+  "BanditLand3": [
+   13455484,
+   "int"
+  ],
+  "BanditTruce3": [
+   16741640,
+   "int"
+  ],
+  "Bandit3ARel": [
+   16754068,
+   "int"
+  ],
+  "INA3": [
+   16741024,
+   "string"
+  ],
+  "IRACE3": [
+   16747456,
+   "string"
+  ],
+  "IP3": [
+   16741516,
+   "int"
+  ],
+  "IS3": [
+   16741536,
+   "int"
+  ],
+  "IK3": [
+   16741556,
+   "int"
+  ],
+  "IG3": [
+   16741600,
+   "int"
+  ],
+  "IL3": [
+   16741496,
+   "int"
+  ],
+  "IW3": [
+   16742920,
+   "int"
+  ],
+  "IV3": [
+   16752844,
+   "int"
+  ],
+  "IA3": [
+   16741620,
+   "int"
+  ],
+  "MN4": [
+   16739232,
+   "string"
+  ],
+  "MLEN4": [
+   16739392,
+   "string"
+  ],
+  "MM4": [
+   16741460,
+   "int"
+  ],
+  "ML4": [
+   13455628,
+   "int"
+  ],
+  "MH4": [
+   16740256,
+   "int"
+  ],
+  "HCOST4": [
+   16740068,
+   "int"
+  ],
+  "MT4": [
+   16744716,
+   "int"
+  ],
+  "MercAssim4": [
+   16761680,
+   "int"
+  ],
+  "MMN4": [
+   16738624,
+   "string"
+  ],
+  "MA4": [
+   16743000,
+   "int"
+  ],
+  "MMA4": [
+   16743004,
+   "int"
+  ],
+  "MMS4": [
+   16740236,
+   "int"
+  ],
+  "MLES4": [
+   16740216,
+   "int"
+  ],
+  "MIC4": [
+   16743064,
+   "int"
+  ],
+  "ACN4": [
+   16739072,
+   "string"
+  ],
+  "ACS4": [
+   16740192,
+   "int"
+  ],
+  "BanditName4": [
+   16738784,
+   "string"
+  ],
+  "BanditLeader4": [
+   16739552,
+   "string"
+  ],
+  "BanditMen4": [
+   16739968,
+   "int"
+  ],
+  "BanditMenWarlord4": [
+   16740024,
+   "int"
+  ],
+  "BanditGold4": [
+   16740048,
+   "int"
+  ],
+  "BanditLand4": [
+   13455488,
+   "int"
+  ],
+  "BanditTruce4": [
+   16741644,
+   "int"
+  ],
+  "Bandit4ARel": [
+   16754072,
+   "int"
+  ],
+  "INA4": [
+   16741056,
+   "string"
+  ],
+  "IRACE4": [
+   16747488,
+   "string"
+  ],
+  "IP4": [
+   16741520,
+   "int"
+  ],
+  "IS4": [
+   16741540,
+   "int"
+  ],
+  "IK4": [
+   16741560,
+   "int"
+  ],
+  "IG4": [
+   16741604,
+   "int"
+  ],
+  "IL4": [
+   16741500,
+   "int"
+  ],
+  "IW4": [
+   16742924,
+   "int"
+  ],
+  "IV4": [
+   16752848,
+   "int"
+  ],
+  "IA4": [
+   16741624,
+   "int"
+  ],
+  "MN5": [
+   16739264,
+   "string"
+  ],
+  "MLEN5": [
+   16739424,
+   "string"
+  ],
+  "MM5": [
+   16741464,
+   "int"
+  ],
+  "ML5": [
+   13455632,
+   "int"
+  ],
+  "MH5": [
+   16740260,
+   "int"
+  ],
+  "HCOST5": [
+   16740072,
+   "int"
+  ],
+  "MT5": [
+   16744720,
+   "int"
+  ],
+  "MercAssim5": [
+   16761684,
+   "int"
+  ],
+  "MMN5": [
+   16738656,
+   "string"
+  ],
+  "MA5": [
+   16743008,
+   "int"
+  ],
+  "MMA5": [
+   16743012,
+   "int"
+  ],
+  "MMS5": [
+   16740240,
+   "int"
+  ],
+  "MLES5": [
+   16740220,
+   "int"
+  ],
+  "MIC5": [
+   16743068,
+   "int"
+  ],
+  "ACN5": [
+   16739104,
+   "string"
+  ],
+  "ACS5": [
+   16740196,
+   "int"
+  ],
+  "BanditName5": [
+   16738816,
+   "string"
+  ],
+  "BanditLeader5": [
+   16739584,
+   "string"
+  ],
+  "BanditMen5": [
+   16739972,
+   "int"
+  ],
+  "BanditMenWarlord5": [
+   16740028,
+   "int"
+  ],
+  "BanditGold5": [
+   16740052,
+   "int"
+  ],
+  "BanditLand5": [
+   13455492,
+   "int"
+  ],
+  "BanditTruce5": [
+   16741648,
+   "int"
+  ],
+  "Bandit5ARel": [
+   16754076,
+   "int"
+  ],
+  "INA5": [
+   16741088,
+   "string"
+  ],
+  "IRACE5": [
+   16747520,
+   "string"
+  ],
+  "IP5": [
+   16741524,
+   "int"
+  ],
+  "IS5": [
+   16741544,
+   "int"
+  ],
+  "IK5": [
+   16741564,
+   "int"
+  ],
+  "IG5": [
+   16741608,
+   "int"
+  ],
+  "IL5": [
+   16741504,
+   "int"
+  ],
+  "IW5": [
+   16742928,
+   "int"
+  ],
+  "IV5": [
+   16752852,
+   "int"
+  ],
+  "IA5": [
+   16741628,
+   "int"
+  ],
+  "SmallhavenTroopUnlock": [
+   16764448,
+   "int"
+  ],
+  "SmallHavenRecruit": [
+   16746432,
+   "int"
+  ],
+  "RihmmTroopUnlock": [
+   16764452,
+   "int"
+  ],
+  "RihhmRecruit": [
+   16746488,
+   "int"
+  ],
+  "MarketScumTroopUnlock": [
+   16764456,
+   "int"
+  ],
+  "MarketScum": [
+   13455780,
+   "int"
+  ],
+  "ShaianTroopUnlock": [
+   16764460,
+   "int"
+  ],
+  "ShaianRecruit": [
+   16755852,
+   "int"
+  ],
+  "DarkdaleTroopUnlock": [
+   16764464,
+   "int"
+  ],
+  "DarkdaleRecruit": [
+   16761264,
+   "int"
+  ],
+  "DarkdaleFolk": [
+   13456060,
+   "int"
+  ],
+  "SnatchSandTroopUnlock": [
+   16764480,
+   "int"
+  ],
+  "SnatchSandRecruit": [
+   16764440,
+   "int"
+  ],
+  "CalmSandsTroopUnlock": [
+   16764484,
+   "int"
+  ],
+  "CalmSandsRecruit": [
+   16764476,
+   "int"
+  ],
+  "ArasukTroopUnlock": [
+   16764632,
+   "int"
+  ],
+  "ArasukRecruit": [
+   16755844,
+   "int"
+  ],
+  "SMercPostTroopUnlock": [
+   16764512,
+   "int"
+  ],
+  "MercS": [
+   13455644,
+   "int"
+  ],
+  "CombatAcadTroopUnlock": [
+   16764504,
+   "int"
+  ],
+  "AcademySoldier": [
+   16746360,
+   "int"
+  ],
+  "HuntsmanTroopUnlock": [
+   16764516,
+   "int"
+  ],
+  "HuntsmansRestRecruit": [
+   16758248,
+   "int"
+  ],
+  "NomadMercTroopUnlock": [
+   16764508,
+   "int"
+  ],
+  "SouthernNomadMercs": [
+   13455876,
+   "int"
+  ],
+  "HolyRosesTroopUnlock": [
+   16764528,
+   "int"
+  ],
+  "HOKnight": [
+   16742856,
+   "int"
+  ],
+  "BMercPostTroopUnlock": [
+   16764500,
+   "int"
+  ],
+  "MercB": [
+   13455648,
+   "int"
+  ],
+  "BlackmarketMercTroopUnlock": [
+   16764488,
+   "int"
+  ],
+  "MarketBandit": [
+   16742772,
+   "int"
+  ],
+  "BenTroopUnlock": [
+   16764492,
+   "int"
+  ],
+  "BenthaTroops": [
+   13456080,
+   "int"
+  ],
+  "ThickbloodTroopUnlock": [
+   16764496,
+   "int"
+  ],
+  "ThickbloodBandit": [
+   16748280,
+   "int"
+  ],
+  "GoblinSlave": [
+   16736756,
+   "int"
+  ],
+  "GoblinwoodMercTroopUnlock": [
+   16764524,
+   "int"
+  ],
+  "GoblinwoodMerc": [
+   13455988,
+   "int"
+  ],
+  "UktakTroopUnlock": [
+   16764520,
+   "int"
+  ],
+  "UktakRecruited": [
+   16761176,
+   "int"
+  ],
+  "GoblinwoodRecruitTroopUnlock": [
+   16764548,
+   "int"
+  ],
+  "GoblinwoodRecruit": [
+   16758268,
+   "int"
+  ],
+  "SlaversFortTroopUnlock": [
+   16764996,
+   "int"
+  ],
+  "HSlave": [
+   16739988,
+   "int"
+  ],
+  "HSSoldier": [
+   16739992,
+   "int"
+  ],
+  "ForeignMercName1": [
+   16756384,
+   "string"
+  ],
+  "ForeignMercCost1": [
+   16756104,
+   "int"
+  ],
+  "ForeignMercQuant1": [
+   16756092,
+   "int"
+  ],
+  "ForeignMercType1": [
+   16756116,
+   "int"
+  ],
+  "ForeignMercName2": [
+   16756416,
+   "string"
+  ],
+  "ForeignMercCost2": [
+   16756108,
+   "int"
+  ],
+  "ForeignMercQuant2": [
+   16756096,
+   "int"
+  ],
+  "ForeignMercType2": [
+   16756120,
+   "int"
+  ],
+  "ForeignMercName3": [
+   16756448,
+   "string"
+  ],
+  "ForeignMercCost3": [
+   16756112,
+   "int"
+  ],
+  "ForeignMercQuant3": [
+   16756100,
+   "int"
+  ],
+  "ForeignMercType3": [
+   16756124,
+   "int"
+  ],
+  "ForeignMercName4": [
+   16760864,
+   "string"
+  ],
+  "ForeignMercCost4": [
+   16761324,
+   "int"
+  ],
+  "ForeignMercQuant4": [
+   16761316,
+   "int"
+  ],
+  "ForeignMercType4": [
+   16761320,
+   "int"
+  ],
+  "ForeignMercName5": [
+   16762496,
+   "string"
+  ],
+  "ForeignMercCost5": [
+   16762964,
+   "int"
+  ],
+  "ForeignMercQuant5": [
+   16762968,
+   "int"
+  ],
+  "ForeignMercType5": [
+   16762972,
+   "int"
+  ]
+ }
+}

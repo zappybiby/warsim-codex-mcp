@@ -14,7 +14,7 @@ import sys
 import time
 
 from warsim_overview import read_overview
-from warsim_semantics import REPORT_SECTIONS, confirmed_choice, visible_prompt
+from warsim_semantics import annual_report_visible, confirmed_choice, visible_prompt
 
 
 class Coord(C.Structure):
@@ -175,13 +175,45 @@ def open_game_memory(pid):
     return (process, address) if address is not None else (None, None)
 
 
-class Console:
+class GameMemory:
+    def __init__(self, process, base):
+        self.memory_process = process
+        self.image_base = base
+
+    def game_bytes(self, address, size):
+        buffer, copied = C.create_string_buffer(size), C.c_size_t()
+        if read_process_memory(self.memory_process, address, buffer, size, C.byref(copied)) and copied.value == size:
+            return buffer.raw
+        return None
+
+    def game_integer(self, offset):
+        data = self.game_bytes(self.image_base + offset, 4)
+        return int.from_bytes(data, "little", signed=True) if data is not None else None
+
+    def game_string(self, offset, limit=512, multiline=False):
+        # The 64-bit libstdc++ string begins with a data pointer and byte count.
+        header = self.game_bytes(self.image_base + offset, 16)
+        if header is None:
+            return None
+        pointer, length = struct.unpack("<QQ", header)
+        if length == 0:
+            return ""
+        if not pointer or length > limit:
+            return None
+        raw = self.game_bytes(pointer, length)
+        if raw is None:
+            return None
+        value = raw.decode("cp437")
+        return value if multiline else " ".join(value.split())
+
+
+class Console(GameMemory):
     def __init__(self, pid, overview=False):
         self.pid = pid
         self.process = None
         self.output = None
         self.input = None
-        self.memory_process = None
+        super().__init__(None, None)
         self.attached = False
         self.overview_enabled = overview
         self.overview = None
@@ -232,30 +264,23 @@ class Console:
             raise OSError("Warsim closed.")
         require(status == WAIT_TIMEOUT, "Check Warsim process")
 
-    def game_bytes(self, address, size):
-        buffer, copied = C.create_string_buffer(size), C.c_size_t()
-        if read_process_memory(self.memory_process, address, buffer, size, C.byref(copied)) and copied.value == size:
-            return buffer.raw
-        return None
+    def add_context(self, screen):
+        if not self.memory_process:
+            return
+        from warsim_context import sample_context
+        try:
+            context = sample_context(self.memory_process, self.image_base)
+        except (OSError, AttributeError):
+            return
+        if context:
+            fresh = self.read(annual_report=context["stage"] == "annual")
+            if fresh["revision"] == screen["revision"]:
+                screen["context"] = context
+                screen.pop("report", None)
+                if "report" in fresh:
+                    screen["report"] = fresh["report"]
 
-    def game_integer(self, offset):
-        data = self.game_bytes(self.image_base + offset, 4)
-        return int.from_bytes(data, "little", signed=True) if data is not None else None
-
-    def game_string(self, offset):
-        # The 64-bit libstdc++ string begins with a data pointer and byte count.
-        header = self.game_bytes(self.image_base + offset, 16)
-        if header is None:
-            return None
-        pointer, length = struct.unpack("<QQ", header)
-        if length == 0:
-            return ""
-        if not pointer or length > 512:
-            return None
-        raw = self.game_bytes(pointer, length)
-        return " ".join(raw.decode("cp437").split()) if raw is not None else None
-
-    def read(self):
+    def read(self, annual_report=None):
         self.check_running()
         info = BufferInfo()
         # The console can be resized between querying the viewport and reading it.
@@ -288,7 +313,7 @@ class Console:
         if self.input and get_console_mode(self.input, C.byref(mode)):
             screen["input_mode"] = mode.value
         screen["revision"] = hashlib.sha256(json.dumps(screen).encode("ascii")).hexdigest()[:16]
-        if any(section in screen["text"].upper() for section in REPORT_SECTIONS):
+        if annual_report or (annual_report is None and annual_report_visible(screen["text"])):
             # Annual reports clear the buffer and can scroll above the visible console.
             top = max(0, region.top - 64)
             count = region.top - top
@@ -470,6 +495,7 @@ def parse_args(raw_args):
         command.add_argument("--overview", action="store_true", help="include live kingdom state when supported")
     for command in (read, send):
         command.add_argument("--guard", action="store_true", help=argparse.SUPPRESS)
+        command.add_argument("--context", action="store_true", help="identify the active game handler")
     for command in (wait, watch):
         command.add_argument("--after", metavar="REVISION", help="wait for a screen with a different revision")
     send.add_argument("--after", metavar="REVISION", help="send only if the current revision matches")
@@ -500,14 +526,20 @@ def run(args):
             status = "current"
             if args.guard:
                 status, screen = settled_interaction(console, screen, INTERACTION_TIMEOUT)
+            if args.context and status == "current":
+                console.add_context(screen)
             emit(status, screen, args.json)
             return 0
         if args.command == "send":
             if args.guard:
                 status, screen = guarded_input(console, args, screen)
+                if args.context and status in ("changed", "stale"):
+                    console.add_context(screen)
                 emit(status, screen, args.json)
                 return 2 if status == "stale" else 0
             if args.after and args.after != screen["revision"]:
+                if args.context:
+                    console.add_context(screen)
                 emit("stale", screen, args.json)
                 return 2
             console.send(args.text, not args.no_enter)
@@ -527,6 +559,8 @@ def run(args):
                     emit("state" if status == "timeout" else status, screen, True)
                     after = screen["revision"]
         status, screen = wait_for_update(console, after, args.timeout, args.settle)
+        if args.command == "send" and args.context and status == "changed":
+            console.add_context(screen)
         emit(status, screen, args.json)
         return 0
 

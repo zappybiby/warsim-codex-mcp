@@ -7,13 +7,16 @@ import sqlite3
 import subprocess
 import sys
 
+from warsim_kingdom import read_menu, read_state
 from warsim import INTERACTION_TIMEOUT
 from warsim_chronicle import Chronicle, DEFAULT_DATA, ROOT, console_command
-from warsim_semantics import visible_prompt
+from warsim_semantics import screen_context, visible_prompt
 
 
 INSTRUCTIONS = (
-    "Read the screen and use its revision to send input. The prompt field is a hint. "
+    "Use read_kingdom_state for current figures and menu 11 for annual report text. "
+    "Use kingdom_menu to look up possible paths, then confirm choices on the live screen. "
+    "Read the screen and use its revision to send input. Context identifies the active game handler when available. The prompt field describes the input. "
     "Choose from the current text and available options. Exploration shows routes and remaining chances. Send handles animations. "
     "If busy or unchanged, read again before deciding. Recent actions are captured automatically. "
     "Write court commentary in the ruler's first-person voice, as the Queen or King shown in the game. "
@@ -52,7 +55,7 @@ class WarsimTools:
     def screen(self, operation="read", *options, pid=None):
         if pid is not None and (type(pid) is not int or not 1 <= pid <= 0xffffffff):
             raise ValueError("PID must be a positive Windows process ID.")
-        proc = subprocess.run(console_command(operation, "--guard", *options, pid=pid), capture_output=True,
+        proc = subprocess.run(console_command(operation, "--guard", "--context", *options, pid=pid), capture_output=True,
                               encoding="utf-8", errors="replace", timeout=INTERACTION_TIMEOUT + 6,
                               creationflags=subprocess.DETACHED_PROCESS)
         if proc.returncode not in (0, 2) or not proc.stdout.strip():
@@ -68,6 +71,7 @@ class WarsimTools:
         if screen["status"] in ("busy", "unchanged"):
             result["revision"] = None
         result["prompt"] = visible_prompt(screen) if result["revision"] else {"kind": "unknown"}
+        result["context"] = screen_context(screen, result["prompt"]) if result["revision"] else {"family": "unknown"}
         if "game_year" in screen and not ("Start a New Game" in screen["text"] and "Load a Savegame" in screen["text"]):
             result.update(game_year=screen["game_year"], year_source="memory")
         if "input_sent" in screen:
@@ -75,6 +79,9 @@ class WarsimTools:
         if "report" in screen:
             result["report"] = screen["report"]
         return result
+
+    kingdom_menu = staticmethod(read_menu)
+    read_kingdom_state = staticmethod(read_state)
 
     def read_screen(self, pid=None):
         return self.response(self.screen(pid=pid))
@@ -128,6 +135,10 @@ def tool_catalog():
     pid = integer("Optional Warsim process ID if more than one instance is running.", 1, 0xffffffff)
     revision = string("Revision returned by the previous screen tool.", 16)
     tools = [
+        ("kingdom_menu", "Browse possible kingdom menu paths without using the game console.",
+         {"path": string("Omit for the root or pass a returned submenu path such as 1/1/1.", 128)}, [], True),
+        ("read_kingdom_state", "Read kingdom data directly from memory. Omit menu for all groups except long report text.",
+         {"pid": pid, "menu": integer("Choose a section from 1 to 11. Menu 11 includes stored report text.", 1, 11)}, [], True),
         ("read_screen", "Read the settled Warsim console, with visible prompt hints, live year and annual report text when available.", {"pid": pid}, [], True),
         ("send_input", "Send a choice or text and get the next settled screen and prompt hints. A stale revision sends no input.",
          {"pid": pid, "revision": revision,

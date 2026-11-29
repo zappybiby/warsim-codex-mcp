@@ -7,7 +7,7 @@ import sqlite3
 import sys
 import time
 
-from warsim_semantics import NEW_YEAR_HEADING, REPORT_SECTIONS, dated_screen, is_navigation, outcome_receipt, resource_changes, resource_values
+from warsim_semantics import NEW_YEAR_HEADING, annual_report_visible, dated_screen, is_navigation, outcome_receipt, resource_changes, resource_values
 
 
 ROOT = Path(__file__).resolve().parent
@@ -116,7 +116,7 @@ class Chronicle:
 
     @staticmethod
     def action_receipt(text):
-        if NEW_YEAR_HEADING in text or any(section in text.upper() for section in REPORT_SECTIONS):
+        if NEW_YEAR_HEADING in text or annual_report_visible(text):
             return ""
         return outcome_receipt(text)
 

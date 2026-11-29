@@ -11,7 +11,11 @@ EXPLORATION_EXIT = re.compile(r"^0\s+to\s+exit(?=\s|enter\b|cannot\b|$)", re.I)
 EXPLORE_HERE = re.compile(r"enter\s+1\s+to\s+explore,\s*(\d+)\s+chances to explore remaining", re.I)
 TRAVEL = re.compile(r"\bor\s+(\d+)\s+to\s+((?:head|return)\s+.+?)(?=\s+or\s+\d+\s+to\s+|$)", re.I)
 NO_EXPLORATION = "cannot explore anymore"
-REPORT_SECTIONS = ("----NOTABLE EVENTS", "----TROOP CHANGES", "----BATTLE REPORTS", "----TOTAL FINANCE")
+ANNUAL_HEADINGS = frozenset((
+    "INCOME", "EXPENSES", "TROOP CHANGES", "STAFF TRAINING", "NOTABLE EVENTS", "SPY REPORTS",
+    "BATTLE REPORTS", "PLAGUE REPORT", "TOTAL FINANCE", "TRIBUTES AND TAXES", "HARVEST", "CARAVANS",
+    "INTEREST", "PILLAGING", "MINES", "PUBLIC OPINION", "WAGES", "ROBBED", "OTHER EXPENSES", "PRISON INCOME",
+))
 NAVIGATION = ("about ", "view ", "read ", "look ", "show ", "review ", "help ", "back", "return", "exit",
               "move ", "continue", "skip", "i'd like to know", "stop viewing", "no, i don't want to watch", "visit ",
               "interesting", "i still wish to move on", "launch no attacks", "explore here", "tell me about ",
@@ -31,6 +35,25 @@ ACTION_MESSAGES = tuple((re.compile(pattern, re.I | re.M), label) for pattern, l
     (r"^The raiding force of [^\n]+ has broken\s+into your lands and raided some gold!\s+\[-([\d,]+) gold\]",
      r"Raid cost \1 gold"),
 ))
+
+
+def annual_report_visible(text):
+    return any(line.startswith("----") and line.endswith("----") and line.strip("- ") in ANNUAL_HEADINGS
+               for line in (row.strip().upper() for row in text.splitlines()))
+
+
+def screen_context(screen, prompt):
+    if "context" in screen:
+        return screen["context"]
+    if "report" in screen or annual_report_visible(screen["text"]):
+        family, stage = "report", "annual"
+    elif "exploration" in prompt:
+        family, stage = "exploration", prompt["exploration"]["area"]
+    elif KINGDOM_YEAR.search(screen["text"]):
+        family, stage = "kingdom", "menu"
+    else:
+        return {"family": "unknown"}
+    return {"family": family, "stage": stage, "source": "screen"}
 
 
 def menu_entry(line):
@@ -108,6 +131,10 @@ def exploration_prompt(screen, lines, options):
 
 
 def visible_prompt(screen):
+    native = screen.get("context", {})
+    if native.get("source") == "game_stack" and native["stage"] == "annual":
+        # The three report renderers are blocked in system("pause") at these sites.
+        return {"kind": "key", "source": "game_stack"}
     lines = screen["text"].splitlines()
     cursor = screen.get("cursor")
     if cursor and 0 <= cursor[1] < len(lines):
@@ -124,14 +151,15 @@ def visible_prompt(screen):
         return {"kind": "key", "source": "screen"}
 
     options = [option for line in lines if (option := menu_entry(line))]
-    if exploration := exploration_prompt(screen, lines, options):
-        return exploration
+    if native.get("family") in (None, "exploration"):
+        if exploration := exploration_prompt(screen, lines, options):
+            return exploration
     if any(option["available"] for option in options):
         return {"kind": "choice", "source": "screen", "options": options}
 
     instruction = next((line for line in reversed(tail) if line not in ("-", ">", ":")
                         and not (line.startswith("[") and line.endswith("]"))), "")
-    if (instruction.startswith(("how many", "how much", "enter an amount", "enter a number"))
+    if (instruction.startswith(("how many", "how much", "enter an amount", "enter a number", "enter the number of"))
             or "enter 0 to buy none" in instruction):
         return {"kind": "number", "source": "screen"}
     if instruction.startswith(("enter ", "type ", "what is ", "what will ", "choose the name of your savefile")) and any(
